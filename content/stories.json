@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-12-01",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -1057,6 +1057,114 @@
         {
           "label": "The Decoder, Nov 19, 2026",
           "url": "https://the-decoder.com/googles-latest-ai-model-is-faster-cheaper-and-smarter-than-its-flagship-predecessor-from-just-weeks-ago/"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-delays-frontier-pretraining-shifts-staff-safety",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "Anthropic pauses frontier model pretraining and moves 100 staff to safety",
+      "dek": "Anthropic has delayed pretraining for its next-generation models by at least six weeks and reassigned more than 100 employees to safety teams amid calls for mandatory legislation.",
+      "author": "Lena Fischer",
+      "date": "2026-11-30",
+      "paragraphs": [
+        "Anthropic has paused pretraining on its next generation of frontier artificial intelligence models for at least six weeks. Alongside the training delay, the company reassigned more than 100 staff members to internal safety teams, shifting technical resources toward risk evaluation as frontier development paces accelerate.",
+        "The internal pause coincides with a public push by Anthropic chief executive Dario Amodei for binding federal legislation to regulate frontier artificial intelligence. In a published proposal, Amodei called for statutory speed limits on using AI systems to develop subsequent frontier models, alongside mandatory waiting periods of 60 to 90 days before frontier deployments to mitigate recursive self-improvement risks.",
+        "The legislative blueprint would also grant government authorities explicit powers to halt or block model releases that fail to meet safety criteria. Critics and industry observers noted that while Anthropic has voluntarily slowed its training pipeline by six weeks, the company continues regular commercial deployments as debates intensify over regulatory barriers in the frontier AI sector."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Nov 30, 2026",
+          "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-AI-legislation/"
+        },
+        {
+          "label": "TechCrunch, Nov 30, 2026",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "label": "The Verge, Nov 30, 2026",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+        }
+      ]
+    },
+    {
+      "slug": "amazon-launches-quick-ai-office-suite",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "Amazon launches Quick office suite built around collaborative AI agents",
+      "dek": "Amazon Web Services introduced Quick Docs, Quick Sheets, and Quick Slides to compete with Google Workspace and Microsoft 365 using autonomous document agents.",
+      "author": "Dev Okafor",
+      "date": "2026-11-30",
+      "paragraphs": [
+        "Amazon Web Services announced a new productivity suite designed to challenge Microsoft 365 and Google Workspace in enterprise office environments. The lineup consists of Quick Docs, Quick Sheets, and Quick Slides, which Amazon built natively in the cloud to support collaboration between human users and autonomous software agents.",
+        "The embedded Quick agents are designed to take an active role in workplace production rather than functioning solely as conversational assistants. Amazon said the agents can directly perform text edits, leave feedback comments, generate presentation decks, and manage calculations across spreadsheets, with rollouts scheduled to begin in December.",
+        "The release represents Amazon's latest attempt to establish a direct foothold in end-user productivity software. By centering the software on agentic capabilities, AWS is betting enterprise customers will transition routine drafting, analysis, and administrative document work to autonomous workflows operating across connected business applications."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Nov 30, 2026",
+          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+        },
+        {
+          "label": "TechCrunch, Nov 30, 2026",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+        },
+        {
+          "label": "Ars Technica, Nov 30, 2026",
+          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-overhauls-export-compliance-adds-executive-roles",
+      "category": "policy",
+      "tag": "",
+      "lead": false,
+      "title": "Nvidia creates executive compliance roles amid trade control scrutiny",
+      "dek": "Nvidia established three senior compliance posts and expanded shipment oversight as chief executive Jensen Huang prepares to testify before congressional committees.",
+      "author": "Tomás Rivera",
+      "date": "2026-11-30",
+      "paragraphs": [
+        "Nvidia announced plans to overhaul its internal export control systems, introducing enhanced compliance, employee training, and operational tracking to prevent unauthorized entities from accessing its advanced hardware. The company confirmed it is adding tracking requirements and coordinating with federal authorities to combat international smuggling and chip diversion.",
+        "As part of the restructuring, Nvidia created three executive roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence and National Security. The appointments come after reports that advanced Nvidia servers reached restricted overseas entities despite US export limits, including hardware that supplier Gigabyte stated had originally been shipped to Malaysia.",
+        "The compliance measures precede scheduled congressional appearances by company leadership. Chief executive Jensen Huang is set to testify before three House committees, including intelligence and foreign affairs, while Nvidia general counsel Tim Teter will attend a closed-door questioning session with select House committees."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Nov 30, 2026",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+        },
+        {
+          "label": "TechCrunch, Nov 30, 2026",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+        },
+        {
+          "label": "The Verge, Nov 29, 2026",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        }
+      ]
+    },
+    {
+      "slug": "openai-countersues-apple-alleging-trade-secret-theft",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "OpenAI countersues Apple over alleged trade secret theft and coercion",
+      "dek": "OpenAI filed a California countersuit accusing Apple of taking confidential information through a former employee and using threats to stifle market competition.",
+      "author": "Mara Ellison",
+      "date": "2026-11-30",
+      "paragraphs": [
+        "OpenAI filed a countersuit against Apple in a California court, escalating an ongoing legal conflict between the two technology companies. The filing responds to a lawsuit Apple brought several months earlier, which accused OpenAI of trade secret misappropriation.",
+        "In its countersuit, OpenAI alleged that Apple obtained proprietary and confidential material through a former OpenAI worker. The court documents also claim that Apple engaged in unfair business practices designed to hinder market competition, asserting the company undermined supplier relationships using coercion and threats.",
+        "The legal battle marks a sharp deterioration in relations between the firms, which previously partnered on consumer-facing generative features. Neither company disclosed specific damages sought in the countersuit, and proceedings remain underway in federal district court."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Nov 30, 2026",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
         }
       ]
     }
