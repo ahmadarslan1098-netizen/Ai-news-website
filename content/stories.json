@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -1165,6 +1165,94 @@
         {
           "label": "The Verge, Nov 30, 2026",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-spacex-kyber-galaxy-orbit",
+      "category": "chips",
+      "tag": "hardware",
+      "lead": false,
+      "title": "Nvidia and SpaceX unveil Kyber Galaxy orbital AI servers",
+      "dek": "Nvidia and SpaceX have co-designed a space-hardened compute cluster linking 72 Rubin GPUs as financial lenders express hesitation over orbital collateral.",
+      "author": "Priya Nair",
+      "date": "2026-12-01",
+      "paragraphs": [
+        "Nvidia has unveiled Kyber Galaxy, an orbital server system developed in collaboration with SpaceX to operate artificial intelligence clusters in low Earth orbit. Built around Nvidia's Vera Rubin architecture, each space-hardened node integrates 72 Rubin graphics processing units and 36 Vera central processing units. The company stated that the cableless server design achieves the compute density of a standard terrestrial data center rack while reducing physical volume by two-thirds.",
+        "The hardware is intended to support SpaceX's planned Starmind satellite constellation, which entails deploying an estimated $19 billion worth of processors into orbit each year. The deployment strategy has encountered resistance from commercial debt markets, where institutional lenders have balked at accepting spaceborne hardware as loan collateral. Kyber Galaxy systems are scheduled to begin launching on SpaceX flights next year."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Dec 1, 2026",
+          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+        },
+        {
+          "label": "The Decoder, Dec 1, 2026",
+          "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/"
+        }
+      ]
+    },
+    {
+      "slug": "openai-funding-round-valuation-pushback",
+      "category": "funding",
+      "tag": "venture",
+      "lead": false,
+      "title": "OpenAI struggles to close $20 billion round as quarterly losses mount",
+      "dek": "Investors have balked at OpenAI's proposed valuation and $13.5 billion quarterly cash burn, forcing an extended deadline and trimmed targets for its funding round.",
+      "author": "Dev Okafor",
+      "date": "2026-12-01",
+      "paragraphs": [
+        "OpenAI is struggling to complete its target $20 billion financing round as prospective venture backers push back against the company's valuation expectations and mounting expenses. The company has reduced its target valuation from $1.4 trillion to $1.25 trillion and extended the timeline to close the round, following Anthropic's recent public market debut.",
+        "Investor reluctance is driven primarily by OpenAI's operating losses, with the company currently spending $13.5 billion per quarter, roughly 24 times Anthropic's cash burn rate. Backers have raised concerns regarding the capital required to sustain frontier research and infrastructure operations, resulting in protracted discussions over deal terms."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 1, 2026",
+          "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+        }
+      ]
+    },
+    {
+      "slug": "amazon-releases-ergo-open-weight-model",
+      "category": "models",
+      "tag": "open-weights",
+      "lead": false,
+      "title": "Amazon debuts Ergo open-weight model with commercial licensing caps",
+      "dek": "Amazon has introduced Ergo, its first in-house open-weight coding model designed to rival Chinese systems while restricting commercial access for large enterprise resellers.",
+      "author": "Jonas Weber",
+      "date": "2026-12-01",
+      "paragraphs": [
+        "Amazon Web Services has introduced Ergo, marking its first internally developed open-weight foundation model. Amazon is marketing the system as an American alternative to open models developed in China, such as Kimi K3.1 Pro, aimed at enterprise customers seeking to deploy localized coding models without sending internal source code to proprietary frontier service providers.",
+        "Amazon reported that Ergo achieved scores of 74.2 percent on the DeepSWE benchmark and 31.5 percent on FrontierSWE v2, leading existing domestic open-weight models while trailing top Chinese competitors. The release carries commercial restrictions: AI providers that generate more than $20 million in revenue must execute an independent commercial contract with Amazon rather than using the standard license."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 1, 2026",
+          "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/"
+        },
+        {
+          "label": "TechCrunch, Dec 1, 2026",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        }
+      ]
+    },
+    {
+      "slug": "state-attorneys-general-block-character-ai-data-sale",
+      "category": "policy",
+      "tag": "privacy",
+      "lead": false,
+      "title": "State attorneys general move to halt Character.AI bankruptcy data auction",
+      "dek": "Forty-two state attorneys general have petitioned to block bankrupt chatbot startup Character.AI from selling user chat records to an undisclosed bidder for $10 million.",
+      "author": "Lena Fischer",
+      "date": "2026-12-01",
+      "paragraphs": [
+        "A bipartisan group of 42 state attorneys general has filed formal objections in bankruptcy court to block Character.AI from selling its user database for $10 million. The conversational AI startup, which once commanded a valuation exceeding $1 billion, entered bankruptcy proceedings and subsequently agreed to transfer its accumulated user data assets to an undisclosed bidder.",
+        "The state officials argued that the proposed bankruptcy transaction would allow the acquiring party to evade the commitments outlined in Character.AI's original consumer privacy policy. The legal filing maintains that users shared sensitive conversations under the expectation of confidentiality, rendering the unredacted transfer of records unlawful without explicit consent."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch, Dec 1, 2026",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
         }
       ]
     }

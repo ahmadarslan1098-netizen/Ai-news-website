@@ -1,11 +1,47 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "date": "2026-12-01",
+      "text": "Nvidia CEO Jensen Huang defended sales to China during congressional testimony, acknowledging serious mistakes while denying that a former business associate was an intelligence asset.",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "live": true
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Anthropic published research on post-quantum cryptography, dispelling circulating industry claims that an internal AI model had broken 2048-bit RSA encryption.",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "live": false
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Meta launched sales for its $299 Muse Charm wearable AI device, with in-person retail availability scheduled to begin on Thursday.",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "live": false
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Mistral released Mistral Multimodal Embed, an open embedding model that projects images, video, and text into a shared vector space.",
+      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "live": false
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Valve canceled its February 2027 Steam Next Fest event to overhaul game review procedures in response to a surge in AI-generated submissions.",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "live": false
+    },
+    {
+      "date": "2026-12-01",
+      "text": "AI enterprise acquisition startup Aries Global raised $500 million in non-dilutive funding from General Catalyst to finance software company rollups.",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "live": false
+    },
     {
       "date": "2026-11-30",
       "text": "SpaceXSI retired the Cursor coding brand, folding its desktop application into Grok Build following an acquisition earlier this year.",
       "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-11-30",
@@ -203,42 +239,6 @@
       "date": "2026-10-20",
       "text": "OpenAI reported GPT-6 Astra scored 87.4 percent on MultiLangBench for low-resource languages including COBOL and Fortran.",
       "url": "https://the-decoder.com/openai-says-gpt-6-is-much-better-with-legacy-programming-languages-such-as-cobol-and-fortran/",
-      "live": false
-    },
-    {
-      "date": "2026-10-19",
-      "text": "MiniMax released M3.1 Flash, matching Deepseek V4.1 Flash benchmark scores at half the operating cost.",
-      "url": "https://the-decoder.com/minimax-m3-1-flash-shows-chinas-ai-price-race-has-no-floor-in-sight/",
-      "live": false
-    },
-    {
-      "date": "2026-10-19",
-      "text": "Security firm Norforge reported that an attacker used autonomous AI agents to breach more than 100 enterprise websites.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins",
-      "live": false
-    },
-    {
-      "date": "2026-10-18",
-      "text": "The Taste-Bench evaluation suite showed frontier models struggle with long-term strategic decisions, with top model GPT-5.6 Sol answering binary choices correctly under 60 percent of the time.",
-      "url": "https://the-decoder.com/ai-agents-have-bad-taste-in-long-term-decisions-and-a-new-benchmark-proves-it/",
-      "live": false
-    },
-    {
-      "date": "2026-10-18",
-      "text": "Anthropic is consulting law firms and hiring humanities scholars to formalize ethical negotiation norms for commercial and legal AI agents.",
-      "url": "https://the-decoder.com/anthropic-consults-law-firms-to-set-fair-negotiation-norms-before-ai-agents-start-cutting-deals/",
-      "live": false
-    },
-    {
-      "date": "2026-10-18",
-      "text": "Four autonomous agents powered by Gemini 4 Argon defeated Minecraft's Ender Dragon without human intervention at a compute cost of $1,620.",
-      "url": "https://the-decoder.com/four-gemini-4-argon-agents-beat-minecraft-without-any-human-help/",
-      "live": false
-    },
-    {
-      "date": "2026-10-17",
-      "text": "Web publishers are increasingly restricting access to automated browsing agents operated by OpenAI, Meta, Google, and Instinct.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web",
       "live": false
     }
   ]
