@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -1253,6 +1253,98 @@
         {
           "label": "TechCrunch, Dec 1, 2026",
           "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+        }
+      ]
+    },
+    {
+      "slug": "agencies-warn-ai-threat-to-encryption",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "US agencies push post-quantum shift after frontier AI crypto research",
+      "dek": "The National Security Agency urged tech labs to halt certain encryption research after confidential findings showed artificial intelligence could compromise existing standards earlier than expected.",
+      "author": "Dev Okafor",
+      "date": "2026-12-04",
+      "paragraphs": [
+        "Unpublished research from OpenAI and Anthropic has triggered urgent warnings from United States security agencies regarding existing cryptographic infrastructure, according to reporting from the Financial Times. The findings indicate that advances in artificial intelligence could threaten widely deployed public-key encryption methods far sooner than national security planners had previously anticipated. In response, the National Security Agency formally requested that both artificial intelligence laboratories pause their cryptographic vulnerability research and restrict any ongoing inquiries to closely monitored internal teams.",
+        "Federal officials emphasized that standard RSA-2048 implementations have not been compromised by the discoveries so far. Nevertheless, the Cybersecurity and Infrastructure Security Agency, the NSA, and Germany’s Federal Office for Information Security have coordinated advisories urging rapid migration to post-quantum cryptography. In parallel, commercial browser maintainers are beginning to mandate transitions, with Google announcing plans to remove trust for certificates using ECDSA P-256 keys by March 2027 to eliminate exposure across consumer web traffic."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 4, 2026",
+          "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
+        },
+        {
+          "label": "The Decoder, Dec 4, 2026",
+          "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"
+        }
+      ]
+    },
+    {
+      "slug": "senate-challenges-huang-china-chips",
+      "category": "policy",
+      "tag": "",
+      "lead": false,
+      "title": "Senators challenge Nvidia CEO Huang over China chip sales",
+      "dek": "Lawmakers from both parties pressed Nvidia chief executive Jensen Huang over Chinese export compliance, with Senate Democrats considering a criminal referral to the Justice Department.",
+      "author": "Mara Ellison",
+      "date": "2026-12-04",
+      "paragraphs": [
+        "Nvidia chief executive Jensen Huang faced intense bipartisan scrutiny during two days of hearings before the Senate Banking Committee regarding illicit semiconductor shipments to China. Lawmakers pressed Huang on whether the chipmaker actively circumvented federal export restrictions, focusing heavily on his personal and business dealings with Megaspeed executives. Following the testimony, committee leaders argued that Huang’s public statements contradicted documentary evidence concerning intermediary networks used to route high-performance processors into Chinese data centers.",
+        "Senator Elizabeth Warren, the senior Democrat on the committee, announced she would confer with congressional colleagues regarding a formal referral to the Department of Justice for potential criminal prosecution, accusing Huang of misleading Congress under oath. The proceedings highlighted mounting political vulnerability for Nvidia amid tightening hardware controls. Meanwhile, President Donald Trump addressed reporters following the hearings, stating he saw nothing criminal in Huang's conduct despite sharp criticism voiced by committee members throughout the week."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch, Dec 3, 2026",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+        },
+        {
+          "label": "TechCrunch, Dec 3, 2026",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+        },
+        {
+          "label": "The Verge, Dec 4, 2026",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+        }
+      ]
+    },
+    {
+      "slug": "openai-revenue-misses-internal-forecast",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "OpenAI falls 20 percent short of internal revenue forecasts",
+      "dek": "The artificial intelligence company has seen annualized revenue level off at $50 billion following an underwhelming commercial reception for its flagship GPT-6.2 model.",
+      "author": "Jonas Weber",
+      "date": "2026-12-04",
+      "paragraphs": [
+        "OpenAI is trailing its internal financial projections by approximately 20 percent as commercial adoption slows ahead of a potential initial public offering, according to company financial disclosures. The developer’s annualized revenue has plateaued near $50 billion, stalling momentum that had previously driven rapid valuation increases. People familiar with the numbers attributed the deceleration directly to a sluggish customer response following the recent deployment of the GPT-6.2 frontier model family.",
+        "The financial plateau emerges as competitive pressure intensifies across the enterprise market. Rival developer Anthropic recently executed an initial public offering on the Nasdaq exchange that raised $81.3 billion, securing extensive capital reserves for infrastructure buildouts. OpenAI has struggled to sustain enterprise subscription expansion at anticipated margins, forcing executive management to reassess growth timelines and commercial pricing tiers as public market investors evaluate the company's path to sustained profitability."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 4, 2026",
+          "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+        }
+      ]
+    },
+    {
+      "slug": "eu-allies-unveil-industrial-ai-chips",
+      "category": "chips",
+      "tag": "",
+      "lead": false,
+      "title": "European Union and industrial giants launch joint chip initiative",
+      "dek": "European policymakers and eight industrial corporations announced an alliance to develop domestic manufacturing and specialized artificial intelligence hardware by 2028.",
+      "author": "Lena Fischer",
+      "date": "2026-12-04",
+      "paragraphs": [
+        "The European Union and eight major European industrial enterprises unveiled a joint manufacturing and research alliance aimed at reducing technological dependency on the United States and China. Announced at the Paris Tech Creators Summit, the coalition comprises semiconductor equipment manufacturer ASML, software developer SAP, engineering firm Siemens, and AI startup Mistral. The alliance intends to oversee eight coordinated infrastructure and semiconductor initiatives designed to anchor advanced computing production within European borders.",
+        "Central to the program is an industry-funded semiconductor manufacturing entity scheduled to produce its initial hardware designs by 2028. Although participating members declined to disclose specific capital commitments for the early phases, consortium representatives projected that the collective projects could generate up to €150 billion in added annual economic output between 2030 and 2035 by deploying specialized artificial intelligence systems across regional manufacturing plants."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 4, 2026",
+          "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/"
         }
       ]
     }

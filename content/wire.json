@@ -1,11 +1,47 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "items": [
+    {
+      "date": "2026-12-04",
+      "text": "OpenAI introduced discounted ChatGPT Enterprise access for California state and local agencies, waiving monthly platform fees and cutting usage costs by 50 percent.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "live": true
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Alibaba released Qwen4-35B-A3B, an open language model activating 3 billion parameters that completes tasks at $0.55 each.",
+      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+      "live": false
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Meta announced it will exclude unlabeled photorealistic AI content from Instagram recommendations and remove repeat non-compliant accounts.",
+      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+      "live": false
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Black Forest Labs introduced FLUX 3.1 Image, generating and editing 1-megapixel images in three seconds starting at $0.015.",
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "live": false
+    },
+    {
+      "date": "2026-12-04",
+      "text": "DoorDash reported a November data breach in which attackers accessed customer address and contact records using automated AI tools.",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "live": false
+    },
+    {
+      "date": "2026-12-03",
+      "text": "European cybersecurity firm Aikido reached a $4 billion valuation following 400 percent revenue growth to roughly $100 million.",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "live": false
+    },
     {
       "date": "2026-12-01",
       "text": "Nvidia CEO Jensen Huang defended sales to China during congressional testimony, acknowledging serious mistakes while denying that a former business associate was an intelligence asset.",
       "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-01",
@@ -203,42 +239,6 @@
       "date": "2026-10-22",
       "text": "DeepSeek reportedly raised $15 billion in new capital shortly after United States regulators ordered federal agencies to cease using its systems.",
       "url": "https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/",
-      "live": false
-    },
-    {
-      "date": "2026-10-22",
-      "text": "Uber expanded its deployment of OpenAI's ChatGPT Work across its global workforce of more than 30,000 employees.",
-      "url": "https://openai.com/index/uber-chatgpt-work-rollout",
-      "live": false
-    },
-    {
-      "date": "2026-10-22",
-      "text": "A Gartner survey of 2,002 chief information officers revealed that only 13 percent of companies have obtained measurable business returns from AI spending.",
-      "url": "https://the-decoder.com/only-13-percent-of-companies-see-real-returns-from-ai-gartner-survey-finds/",
-      "live": false
-    },
-    {
-      "date": "2026-10-20",
-      "text": "Mistral AI released Voxtral 3, a voice agent stack supporting over 50 languages and real-time external tool integration.",
-      "url": "https://the-decoder.com/mistral-ai-launches-voxtral-3-a-full-voice-agent-stack-that-listens-thinks-and-talks-in-real-time/",
-      "live": false
-    },
-    {
-      "date": "2026-10-20",
-      "text": "Spotify removed more than 50 million AI-generated spam and slop tracks from user recommendations over the past year.",
-      "url": "https://www.theverge.com/entertainment/1014284/spotify-ai-slop-spam-songs-removed",
-      "live": false
-    },
-    {
-      "date": "2026-10-20",
-      "text": "Cloudflare launched Clairic, an AI model designed to extract data from documents faster and cheaper than large language models.",
-      "url": "https://the-decoder.com/cloudflares-clairic-pulls-data-from-documents-faster-and-cheaper-than-llms/",
-      "live": false
-    },
-    {
-      "date": "2026-10-20",
-      "text": "OpenAI reported GPT-6 Astra scored 87.4 percent on MultiLangBench for low-resource languages including COBOL and Fortran.",
-      "url": "https://the-decoder.com/openai-says-gpt-6-is-much-better-with-legacy-programming-languages-such-as-cobol-and-fortran/",
       "live": false
     }
   ]
