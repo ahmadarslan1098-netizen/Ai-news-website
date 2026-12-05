@@ -1,11 +1,35 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "date": "2026-12-05",
+      "text": "OpenAI and Anthropic issued a joint statement pledging to transition internal infrastructure to NIST post-quantum standards by mid-2027 following model-discovered cryptographic weaknesses.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "live": true
+    },
+    {
+      "date": "2026-12-05",
+      "text": "Minimax launched M4, an open multimodal model running on Huawei chips that matches Kimi K3.1 Pro benchmark results at less than half the task cost.",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+      "live": false
+    },
+    {
+      "date": "2026-12-05",
+      "text": "OpenAI researchers Dan Roberts and Mark Chen denied claims by Martin Shkreli alleging the company developed a proof of P=BQP that threatens RSA encryption.",
+      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+      "live": false
+    },
+    {
+      "date": "2026-12-05",
+      "text": "Chinese developers are increasingly targeting Google's Gemini 4 Carbon and Neon models for distillation following tightened access controls at OpenAI and Anthropic.",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "live": false
+    },
     {
       "date": "2026-12-04",
       "text": "OpenAI introduced discounted ChatGPT Enterprise access for California state and local agencies, waiving monthly platform fees and cutting usage costs by 50 percent.",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-04",
@@ -29,6 +53,18 @@
       "date": "2026-12-04",
       "text": "DoorDash reported a November data breach in which attackers accessed customer address and contact records using automated AI tools.",
       "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "live": false
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Nvidia cited problems with its tone at the top in a regulatory filing explaining the delay of its mandatory quarterly financial report.",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "live": false
+    },
+    {
+      "date": "2026-12-04",
+      "text": "TSMC committed an additional $100 billion to expand its Arizona semiconductor fabrication facility to meet sustained demand for advanced processing hardware.",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "live": false
     },
     {
@@ -203,42 +239,6 @@
       "date": "2026-11-09",
       "text": "OpenAI published details on Control Room, an internal platform built to track and terminate computational model workloads when safety or security risks arise.",
       "url": "https://openai.com/index/control-room",
-      "live": false
-    },
-    {
-      "date": "2026-11-09",
-      "text": "OpenAI listed ChatGPT Enterprise on the AWS Marketplace to permit business procurement through existing Amazon Web Services accounts.",
-      "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "live": false
-    },
-    {
-      "date": "2026-11-09",
-      "text": "Apple updated Logic Pro with a $49.99 usage pack option to expand access to native Apple Intelligence creative features.",
-      "url": "https://www.theverge.com/tech/1030084/apple-intelligence-usage-packs-ai-features-creator-studio-logic-pro",
-      "live": false
-    },
-    {
-      "date": "2026-10-23",
-      "text": "OpenAI is nearing completion of a funding round of up to $30 billion after lowering its target valuation.",
-      "url": "https://the-decoder.com/openai-lowers-valuation-target-raises-up-to-30-billion/",
-      "live": false
-    },
-    {
-      "date": "2026-10-23",
-      "text": "Canva launched Craft, a proprietary image generation model built on a two-stage architecture that plans layouts prior to image synthesis.",
-      "url": "https://the-decoder.com/canva-launches-craft-its-first-in-house-image-model/",
-      "live": false
-    },
-    {
-      "date": "2026-10-23",
-      "text": "OpenAI formed a technical partnership with Poland's NASK research institute to collaborate on security testing and AI safety safeguards.",
-      "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
-      "live": false
-    },
-    {
-      "date": "2026-10-22",
-      "text": "DeepSeek reportedly raised $15 billion in new capital shortly after United States regulators ordered federal agencies to cease using its systems.",
-      "url": "https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/",
       "live": false
     }
   ]

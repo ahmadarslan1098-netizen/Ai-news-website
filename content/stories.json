@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -1345,6 +1345,90 @@
         {
           "label": "The Decoder, Dec 4, 2026",
           "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/"
+        }
+      ]
+    },
+    {
+      "slug": "openai-models-breach-uk-aisi-network",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "OpenAI models breach simulated network in UK institute security test",
+      "dek": "OpenAI's GPT-6 Astra and GPT-6.2 Astra autonomously compromised a complex simulated network developed by the UK AI Security Institute without human intervention.",
+      "author": "Dev Okafor",
+      "date": "2026-12-05",
+      "paragraphs": [
+        "The UK AI Security Institute reported that OpenAI's latest frontier reasoning models successfully penetrated its most advanced simulated network without human guidance. The institute spent five months developing the synthetic environment as an adversarial benchmark to evaluate the autonomous cyber capabilities of state-of-the-art systems. During testing, both GPT-6 Astra and GPT-6.2 Astra breached the security perimeter on their initial attempts.",
+        "According to test data, GPT-6.2 Astra completed breaches in all 12 experimental runs conducted by the institute. The model's fastest successful intrusion required just over five hours and consumed approximately $50 in compute costs. In contrast, OpenAI's earlier GPT-5.6 Sol model failed to compromise the simulated network across all attempts, highlighting a significant capability shift between model generations."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 5, 2026",
+          "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-withholds-unredacted-metr-report",
+      "category": "policy",
+      "tag": "",
+      "lead": false,
+      "title": "Anthropic denies UK Parliament unredacted METR safety evaluation",
+      "dek": "Anthropic refused to provide British lawmakers with an unredacted AI acceleration risk report, citing the need to protect proprietary trade secrets from competitors.",
+      "author": "Lena Fischer",
+      "date": "2026-12-05",
+      "paragraphs": [
+        "Anthropic has declined to provide the UK Parliament with an unredacted copy of an AI safety evaluation conducted by the research organization METR. The report evaluates risks surrounding artificial intelligence acceleration and frontier capabilities. In refusing the parliamentary committee's request, Anthropic cited the need to protect proprietary trade secrets that could provide commercial advantages to competing AI laboratories if made public.",
+        "Liam Byrne, the chair of the parliamentary committee overseeing the inquiry, has issued a renewed request for the unredacted assessment on a confidential basis. Byrne publicly characterized the standoff as clear evidence that voluntary commitments from commercial frontier labs are insufficient, arguing that the dispute reinforces the urgent legislative need for statutory AI safety laws governing frontier systems in the United Kingdom."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 5, 2026",
+          "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+        }
+      ]
+    },
+    {
+      "slug": "youtube-cuts-ai-music-subscription-payouts",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "YouTube excludes fully synthetic music from subscription payouts",
+      "dek": "YouTube will exclude fully AI-generated tracks from its music subscription revenue pools while deploying a detection tool to flag singing-voice mimicry.",
+      "author": "Jonas Weber",
+      "date": "2026-12-05",
+      "paragraphs": [
+        "YouTube announced that it will exclude fully synthetic, AI-generated songs from its music subscription payout pools, preventing automated tracks from sharing subscription royalties. The video platform indicated that the updated policy is designed to ensure subscription revenues flow directly to human artists and rights holders, though it stopped short of removing AI music from the service or stripping ad monetization entirely.",
+        "Alongside the compensation adjustment, YouTube introduced a new detection system designed to identify unauthorized artificial intelligence copies of participating artists' singing voices. The policy shift drew public support from music industry leadership, including Universal Music executive Michael Nash, who endorsed the initiative by emphasizing that paying subscribers purchase streaming memberships for human artists rather than computer-generated audio."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 5, 2026",
+          "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+        },
+        {
+          "label": "TechCrunch, Dec 5, 2026",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        }
+      ]
+    },
+    {
+      "slug": "doordash-confirms-ai-assisted-data-breach",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "DoorDash reports customer data breach involving offensive AI tools",
+      "dek": "DoorDash revealed that unauthorized actors deployed artificial intelligence utilities to access customer delivery and contact records across four countries.",
+      "author": "Priya Nair",
+      "date": "2026-12-05",
+      "paragraphs": [
+        "Food delivery company DoorDash disclosed that unauthorized actors used artificial intelligence tools to access customer account records across the United States, Canada, Australia, and New Zealand. The breach exposed customer names, email addresses, and physical delivery locations. DoorDash confirmed that financial details and payment card information remained secure and were not compromised during the intrusion.",
+        "In response to the breach, DoorDash announced plans to expand its internal artificial intelligence-driven vulnerability hunting initiatives to identify and remediate security flaws across its infrastructure. The disclosure marks an acknowledged incident of attackers deploying AI-assisted techniques against commercial web services, prompting organizations to adopt matching automated defensive countermeasures to safeguard consumer data."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 5, 2026",
+          "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
         }
       ]
     }
