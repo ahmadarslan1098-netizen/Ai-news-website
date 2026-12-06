@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -1429,6 +1429,90 @@
         {
           "label": "The Decoder, Dec 5, 2026",
           "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
+        }
+      ]
+    },
+    {
+      "slug": "openai-model-claims-poincare-disproof",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "OpenAI model reports disproof of generalized Poincaré conjecture",
+      "dek": "A formal verification in the Lean language supports an OpenAI system's reported refutation of the Millennium Prize Problem, matching work by Anthropic researchers.",
+      "author": "Dev Okafor",
+      "date": "2026-12-06",
+      "paragraphs": [
+        "An artificial intelligence model developed by OpenAI has reportedly formulated a disproof of the generalized Poincaré conjecture, a longstanding topological problem classified among the Clay Mathematics Institute's Millennium Prize Problems. According to reported findings, at least one approach to the proof has been successfully compiled and checked using the formal verification language Lean, providing mathematical validation of the underlying logic without human refereeing.",
+        "The result coincides with similar theoretical breakthroughs credited to Anthropic researcher Levent Alpöge, who reportedly reached comparable conclusions through automated theorem proving. The generalized Poincaré conjecture asserts topological conditions under which higher-dimensional spaces must be topologically equivalent to spheres, and any confirmed disproof would mark the first resolution of a Millennium Prize Problem achieved primarily by machine intelligence."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 6, 2026",
+          "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+        }
+      ]
+    },
+    {
+      "slug": "clay-institute-withholds-riemann-prize",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "Clay Institute withholds $1 million Riemann prize pending human review",
+      "dek": "The mathematical institute acknowledged Anthropic researcher Levent Alpöge's formal proof of the Riemann hypothesis but will delay payouts until humans understand the working.",
+      "author": "Lena Fischer",
+      "date": "2026-12-06",
+      "paragraphs": [
+        "The Clay Mathematics Institute has described a formally verified proof of the Riemann hypothesis by Anthropic researcher Levent Alpöge as a moment of enormous historic significance, but confirmed it will not award the associated $1 million Millennium Prize immediately. While the proof has cleared formal mechanical checks, the institute emphasized that mathematical conventions require human mathematicians to thoroughly comprehend, interpret, and accept the reasoning.",
+        "The institute stated that its formal adjudication protocols adhere to an unhurried process, noting that computational verification alone does not substitute for explanatory peer consensus. Alpöge's proof addresses the distribution of non-trivial zeros of the Riemann zeta function, an unproven foundation of modern number theory that has resisted manual solutions since Bernhard Riemann proposed it in 1859."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 6, 2026",
+          "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
+        }
+      ]
+    },
+    {
+      "slug": "ai2-dr-tulu-synthetic-search-training",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "Ai2 trains research agent using $18 simulated web environment",
+      "dek": "The Allen Institute for AI developed its 4-billion-parameter DR Tulu 2 agent in a synthetic index, rivaling models one hundred times its size.",
+      "author": "Tomás Rivera",
+      "date": "2026-12-06",
+      "paragraphs": [
+        "The Allen Institute for AI has trained a 4-billion-parameter research agent named DR Tulu 2 inside a simulated web search environment that cost $17.52 to build, avoiding recurring queries against commercial web search application programming interfaces. Despite its compact footprint, the small model surpassed larger open-weights competitors across nine out of 10 search-and-retrieval benchmarks during standardized evaluation tests.",
+        "The model finished just behind Qwen3.5-397B, a system roughly one hundred times larger in parameter volume. Ai2's results indicate that pre-structured synthetic information repositories can substitute for expensive real-time web retrieval during agent fine-tuning, reducing compute overhead and commercial API expenditure without sacrificing multi-step research competence."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 6, 2026",
+          "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/"
+        }
+      ]
+    },
+    {
+      "slug": "pangram-ceo-acknowledges-detector-limits",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "Pangram CEO warns against treating AI text detector as infallible",
+      "dek": "Max Spero disclosed that the detection software misclassifies 35 percent of mixed human-written and machine-generated submissions in internal evaluations.",
+      "author": "Mara Ellison",
+      "date": "2026-12-06",
+      "paragraphs": [
+        "Max Spero, chief executive officer of AI detection startup Pangram, warned users against treating the company's tool as infallible, acknowledging that customers place excessive confidence in automated forensic scoring. In internal evaluations, Pangram's classifier achieved only 65 percent accuracy when evaluating text that combined human writing with generative artificial intelligence outputs, leaving a 35 percent failure rate on blended copy.",
+        "Spero noted that hybrid drafting represents the dominant mode of everyday generative tool usage, rendering the software most vulnerable precisely where user deployment is highest. The admission highlights ongoing technical constraints in statistical text detection as institutional reliance on automated screening grows across education, publishing, and recruitment."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch, Dec 6, 2026",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+        },
+        {
+          "label": "The Decoder, Dec 6, 2026",
+          "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
         }
       ]
     }
