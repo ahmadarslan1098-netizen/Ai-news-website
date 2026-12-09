@@ -1,11 +1,47 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "items": [
+    {
+      "date": "2026-12-08",
+      "text": "The US Department of Justice unsealed an indictment charging three individuals with violating export control regulations to divert Nvidia GPUs to Megaspeed.",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "live": true
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Niantic Spatial unveiled Vega, a model that processes photographs and sensor data to generate three-dimensional real-world navigation maps.",
+      "url": "https://www.technologyreview.com/2026/12/08/creator-pokemon-go-ai-model-real-world/",
+      "live": false
+    },
+    {
+      "date": "2026-12-08",
+      "text": "A UK AI Security Institute study of 80,000 participants found language models raised more funds and doubled petition signing rates compared to human professionals.",
+      "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+      "live": false
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Canva launched Cora, an automated AI agent designed to produce presentations, documents, websites, and social media media across its platform.",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "live": false
+    },
+    {
+      "date": "2026-12-08",
+      "text": "AI inference startup Inco raised $45 million to build autonomous agents aimed at increasing model speeds and reducing operational chip expenses.",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "live": false
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Workplace intelligence startup Concept raised $18 million in venture capital to train AI agents to navigate organizational roles and business goals.",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "live": false
+    },
     {
       "date": "2026-12-06",
       "text": "U.S. Attorney General Todd Blanche appeared on Sunday television broadcasts to defend Nvidia, stating he does not believe the semiconductor firm broke any laws.",
       "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-06",
@@ -203,42 +239,6 @@
       "date": "2026-11-18",
       "text": "OpenAI reported using GPT-6 Astra to optimize integrated circuits for Jalapeño silicon and RISC-V processor designs.",
       "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "live": false
-    },
-    {
-      "date": "2026-11-15",
-      "text": "The Reserve Bank of Australia reported that hiring and employment among workers aged 15 to 24 in software and customer service have fallen sharply relative to older cohorts since late 2022.",
-      "url": "https://the-decoder.com/australias-central-bank-finds-ai-hitting-young-workers-first-especially-in-software-and-customer-service/",
-      "live": false
-    },
-    {
-      "date": "2026-11-15",
-      "text": "Bipartisan members of Congress called for stricter export restrictions on advanced AI silicon and demanded testimony from former Nvidia chief Jensen Huang.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-      "live": false
-    },
-    {
-      "date": "2026-11-14",
-      "text": "OpenAI reassigned researchers from its dedicated robotics unit after general-purpose models including GPT-6 Astra demonstrated direct control over robotic systems.",
-      "url": "https://the-decoder.com/openai-reassigns-robotics-researchers-to-other-teams-as-general-purpose-models-might-make-specialized-robotics-ai-unnecessary/",
-      "live": false
-    },
-    {
-      "date": "2026-11-14",
-      "text": "Google's Gemini 4 Carbon and Anthropic's Fable 5.2 surpassed OpenAI's GPT-6.1 Sol on the MathArena benchmark, though both models require higher compute costs per task.",
-      "url": "https://the-decoder.com/gemini-4-carbon-takes-the-matharena-crown-but-costs-15-times-more-than-gpt-6-1-sol/",
-      "live": false
-    },
-    {
-      "date": "2026-11-13",
-      "text": "Agent framework provider LangChain reached a $3 billion valuation on reported adoption of 7,000 customers for its LangSmith management platform.",
-      "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
-      "live": false
-    },
-    {
-      "date": "2026-11-12",
-      "text": "Google began rolling out Gemini 4 Hydrogen globally to its core search engine to generate visual and conversational responses.",
-      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
       "live": false
     }
   ]
