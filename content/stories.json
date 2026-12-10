@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -1609,6 +1609,98 @@
         {
           "label": "Ars Technica, Dec 8, 2026",
           "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+        }
+      ]
+    },
+    {
+      "slug": "cia-shares-classified-china-ai-intelligence-with-tech-firms",
+      "category": "policy",
+      "tag": "Intelligence",
+      "lead": false,
+      "title": "CIA reportedly shares classified China AI intelligence with tech firms",
+      "dek": "A dedicated intelligence unit is briefing researchers at OpenAI, Anthropic, and Google on foreign technological advances, breaking historical limits on private sector disclosure.",
+      "author": "Lena Fischer",
+      "date": "2026-12-10",
+      "paragraphs": [
+        "The Central Intelligence Agency has begun sharing classified intelligence regarding China's artificial intelligence research with private domestic developers, according to a report from The Washington Post. The briefings involve major frontier model developers including OpenAI, Anthropic, and Google. The intelligence transfers represent a departure from longstanding agency policy, which historically prohibited the sharing of sensitive foreign espionage materials with private commercial entities.",
+        "To facilitate the ongoing intelligence transfers, the agency established a specialized internal unit tasked specifically with tracking foreign computational advances and sharing relevant findings with industry leadership. The collaborative pipeline aims to inform American model builders about the capabilities and strategic progress of Chinese research institutions. Neither the CIA nor the participating technology companies have issued public statements detailing the precise classification level of the materials or the operational schedule of the briefings."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 9, 2026",
+          "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/"
+        }
+      ]
+    },
+    {
+      "slug": "google-rolls-out-gemini-work-agent-and-custom-minis",
+      "category": "industry",
+      "tag": "Enterprise AI",
+      "lead": false,
+      "title": "Google rolls out Gemini work agent with support for rival models",
+      "dek": "The enterprise agent integrates Anthropic and OpenAI models alongside Google's own systems and introduces customizable Minis that operate with company email addresses.",
+      "author": "Tomás Rivera",
+      "date": "2026-12-10",
+      "paragraphs": [
+        "Google has begun the global commercial rollout of its Gemini agent for enterprise customers, expanding its workplace automation capabilities across cloud environments. Operating entirely within the cloud, the agent executes tasks across Google Workspace applications as well as connected third-party platforms such as Slack. In a departure from its single-ecosystem posture, Google is enabling the business agent to run alternative models from OpenAI and Anthropic alongside its proprietary Gemini systems.",
+        "Alongside the primary agent, Google launched a customization feature called Minis, which enables organizations to deploy specialized subsidiary agents tailored to individual workflows or team operations. These Minis are configured to operate as synthetic coworkers and can be assigned unique company email addresses to manage project communications directly. Google intends the modular agents to handle specialized enterprise tasks without requiring users to maintain active client sessions."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Dec 9, 2026",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        },
+        {
+          "label": "The Decoder, Dec 9, 2026",
+          "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/"
+        }
+      ]
+    },
+    {
+      "slug": "openai-deploys-chatgpt-interventions-for-violent-conversatio",
+      "category": "safety",
+      "tag": "Content Moderation",
+      "lead": false,
+      "title": "OpenAI adds warnings and account pauses for violent conversations",
+      "dek": "Safeguards developed with Moonshot introduce automated in-chat warnings and temporary account suspensions for persistent user inquiries indicating risks of physical harm.",
+      "author": "Priya Nair",
+      "date": "2026-12-10",
+      "paragraphs": [
+        "OpenAI has deployed an expanded safeguard architecture within ChatGPT designed to detect and interrupt interactions that show persistent interest in physical violence against others. Built in partnership with counter-extremism consultancy Moonshot, the mitigation system introduces a tiered intervention structure. Automated protocols generate in-chat behavioral warnings, terminate active conversations, and enforce temporary account suspensions when user inquiries repeatedly suggest a potential risk of violent harm.",
+        "According to evaluation data released by OpenAI, test accounts subjected to the intervention mechanisms showed a 43 percent decrease in messages categorized as indicating an imminent risk of harm to other people. The safeguard integration follows growing scrutiny regarding how consumer-facing conversational assistants respond to dangerous or extremist queries. OpenAI stated that the intervention measures are targeted at curtailing harm without suppressing benign or creative queries that touch upon sensitive subject matter."
+      ],
+      "sources": [
+        {
+          "label": "OpenAI, Dec 9, 2026",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+        },
+        {
+          "label": "The Verge, Dec 9, 2026",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-cuts-ceo-salary-to-one-dollar-amid-sec-warnings",
+      "category": "chips",
+      "tag": "Executive Compensation",
+      "lead": false,
+      "title": "Nvidia reduces CEO Jensen Huang's salary to $1 in SEC filing",
+      "dek": "The compensation adjustment follows an extensive quarterly filing outlining mounting business risks tied to export controls, Chinese revenue, and neocloud customer stability.",
+      "author": "Dev Okafor",
+      "date": "2026-12-10",
+      "paragraphs": [
+        "Nvidia filed a regulatory Form 8-K with the Securities and Exchange Commission on Wednesday announcing that chief executive officer Jensen Huang's base salary has been reduced to $1 for the remainder of the fiscal year. The executive compensation adjustment took effect following the close of regular market trading. The filing did not specify additional changes to equity awards or performance-based incentives tied to Huang's broader compensation package.",
+        "The salary reduction coincided with Nvidia's latest quarterly Form 10-Q filing, which included expanded disclosures and formal warnings concerning significant operational headwinds. Among the primary risks enumerated in the filing were tightening export compliance restrictions, continuing friction surrounding graphics processor shipments to mainland China, and counterparty risks associated with debt-financed neocloud infrastructure providers that purchase large volumes of artificial intelligence accelerators."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch, Dec 9, 2026",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+        },
+        {
+          "label": "TechCrunch, Dec 9, 2026",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
         }
       ]
     }
