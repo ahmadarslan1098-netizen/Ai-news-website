@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
     {
       "date": "2026-12-10",
@@ -35,6 +35,42 @@
       "date": "2026-12-10",
       "text": "An evaluation of OpenAI's textGrain watermarking revealed that word deletions and synonym substitutions reduce GPT-5.4 detection accuracy to 47 percent and 80 percent, respectively.",
       "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+      "live": false
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Nvidia plans to retain ownership of cloud computing hardware supplied to regional providers to prevent chip diversion, CEO Jensen Huang told the US House Intelligence Committee.",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "live": false
+    },
+    {
+      "date": "2026-12-10",
+      "text": "OpenAI pledged up to $100 million in loans to the San Francisco Housing Accelerator Fund to assist stalled local residential development projects.",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "live": false
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Black Forest Labs acquired Zurich-based startup mimic robotics to launch an industrial robotics division with more than 60 engineers.",
+      "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+      "live": false
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Black Forest Labs released Flung 8B, a diffusion-based language model that generates up to 6.5 tokens per pass by shaping text from noise.",
+      "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+      "live": false
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Apple updated its HomeView smart display to Software Version 27.3, enabling voice interactions with third-party conversational services including ChatGPT, Claude, and Gemini.",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "live": false
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Meta FAIR introduced the Universal Brain Model, a single foundation model trained on 113,100 hours of neural data across five recording modalities.",
+      "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
       "live": false
     },
     {
@@ -203,42 +239,6 @@
       "date": "2026-12-01",
       "text": "AI enterprise acquisition startup Aries Global raised $500 million in non-dilutive funding from General Catalyst to finance software company rollups.",
       "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "live": false
-    },
-    {
-      "date": "2026-11-30",
-      "text": "SpaceXSI retired the Cursor coding brand, folding its desktop application into Grok Build following an acquisition earlier this year.",
-      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-      "live": false
-    },
-    {
-      "date": "2026-11-30",
-      "text": "Amazon announced plans to sell its custom Trainium processors directly to external data centers starting in late 2027.",
-      "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
-      "live": false
-    },
-    {
-      "date": "2026-11-30",
-      "text": "Google introduced a data setting allowing users to opt out of model training while preserving Search, Maps, and Shopping history.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "live": false
-    },
-    {
-      "date": "2026-11-30",
-      "text": "Apple agreed to commercial partnerships with media outlets including the Associated Press, CNN, and the BBC to provide licensed reporting for Siri AI responses.",
-      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "live": false
-    },
-    {
-      "date": "2026-11-30",
-      "text": "Server processor startup Nuvacore reached a $2.2 billion valuation after securing $200 million in Series A funding led by Coatue.",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "live": false
-    },
-    {
-      "date": "2026-11-30",
-      "text": "The College Board disclosed a cybersecurity incident affecting student and educator records that investigators stated involved advanced AI tools.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
       "live": false
     }
   ]
