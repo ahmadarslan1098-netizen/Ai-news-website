@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -1789,6 +1789,94 @@
         {
           "label": "The Verge, Dec 10, 2026",
           "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+        }
+      ]
+    },
+    {
+      "slug": "openai-launches-gpt-6-3-astra",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "OpenAI launches GPT-6.3 Astra with native audio-video processing",
+      "dek": "OpenAI has released GPT-6.3 Astra, introducing direct audio and video perception alongside a persistent execution mode lasting more than 24 hours.",
+      "author": "Dev Okafor",
+      "date": "2026-12-11",
+      "paragraphs": [
+        "OpenAI has released GPT-6.3 Astra, designating the architecture as its flagship model for complex enterprise and research workflows. The release arrives less than a month after its predecessor, introducing direct comprehension for audio and video feeds without relying on intermediate transcription pipelines. Rather than breaking audiovisual data into isolated frames and text tokens, Astra processes raw continuous streams natively, which the developer claims yields significant improvements in both reasoning performance and system latency.",
+        "The model also introduces an autonomous persistent mode engineered to execute unbroken multistep workflows lasting longer than 24 hours without operator intervention. Early independent benchmark evaluations published by Artificial Analysis found that Astra achieved a measurable cost-per-task efficiency advantage over existing systems, though the model narrowly trailed Anthropic's Claude Fable 5.2 in aggregate reasoning performance benchmarks."
+      ],
+      "sources": [
+        {
+          "label": "OpenAI, Dec 11, 2026",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "label": "The Verge, Dec 11, 2026",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        },
+        {
+          "label": "The Decoder, Dec 11, 2026",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-pauses-pretraining-model-7-threshold",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "Anthropic pauses flagship pretraining over automated research risk",
+      "dek": "Anthropic raised its automated research risk classification to uncertain and paused flagship pretraining after an internal test model crossed critical warning thresholds.",
+      "author": "Lena Fischer",
+      "date": "2026-12-11",
+      "paragraphs": [
+        "Anthropic has raised its automated artificial intelligence research threat classification to uncertain following internal evaluations of an experimental system designated Model 7. Company safety disclosures indicated that Model 7 surpassed established warning thresholds after demonstrating the capability to generate production-ready architectural improvements autonomously. The observed capability milestone confirmed that frontier automated research tools can iteratively modify production systems without direct engineering oversight.",
+        "In response to the threshold event, Anthropic has postponed pretraining for its next planned flagship model. Internal researchers concluded that existing defensive safeguards remain vulnerable against capable external attackers when models possess autonomous self-improvement capabilities. The pretraining pause will remain in place until the company develops and verifies revised containment protocols capable of mitigating risks associated with recursive engineering loops."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 11, 2026",
+          "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+        }
+      ]
+    },
+    {
+      "slug": "midjourney-rolls-out-v9-image-model",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "Midjourney rolls out V9 image model with reasoning mode",
+      "dek": "Midjourney has migrated all users to its V9 image model, adding native typography, complex diagram rendering, and an extended inference-time Thinking mode.",
+      "author": "Jonas Weber",
+      "date": "2026-12-11",
+      "paragraphs": [
+        "Midjourney has shifted its entire platform user base to the V9 image generation model, introducing major architectural updates to prompt adherence and semantic understanding. The new model natively renders coherent typography, complex visual layouts, and detailed technical diagrams from unstructured text prompts. Midjourney also added an inference-time Thinking mode, which allocates additional processing cycles to decompose intricate user constraints before generating final image rasters.",
+        "The platform upgrade includes an integrated 4K upscaler and a persistent facial editing model designed to preserve subject consistency across sequential prompt variations without manual inpainting. Alongside the underlying model deployment, Midjourney launched an overhauled web interface featuring live rendering previews. The company confirmed that V9 replaces earlier iterations as the primary generation engine across all active commercial tiers."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 11, 2026",
+          "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/"
+        }
+      ]
+    },
+    {
+      "slug": "chamberlain-reverses-myq-ai-training-terms",
+      "category": "policy",
+      "tag": "",
+      "lead": false,
+      "title": "Chamberlain drops AI training clause from MyQ terms after backlash",
+      "dek": "Connected garage door vendor Chamberlain revised its upcoming MyQ terms of service to remove provisions granting perpetual licensing of customer data for AI training.",
+      "author": "Priya Nair",
+      "date": "2026-12-11",
+      "paragraphs": [
+        "Smart access manufacturer Chamberlain has updated the terms of service for its MyQ smart garage platform, reversing contractual revisions that had claimed broad rights to customer data for artificial intelligence training. The disputed language, which was scheduled to take effect on January 6 for Chamberlain and Liftmaster hardware, had provoked widespread criticism from privacy advocates and connected-device owners over the scope of intellectual property transfers.",
+        "Under the revised documentation, Chamberlain explicitly removed provisions that would have granted the manufacturer a perpetual license to use recorded camera feeds and telemetry to train commercial machine learning models. The company informed users that account data and device activity will remain protected under traditional opt-in data standards, restricting third-party AI utilization and confirming that customers retain ownership of their residential video data."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Dec 11, 2026",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
         }
       ]
     }
