@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -1877,6 +1877,90 @@
         {
           "label": "The Verge, Dec 11, 2026",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+        }
+      ]
+    },
+    {
+      "slug": "openai-misses-november-enterprise-targets",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "OpenAI misses November revenue targets by wide margin",
+      "dek": "A weak reception for GPT-6.2 Astra contributed to a 42 percent enterprise shortfall as the startup maintains plans for a 2027 initial public offering.",
+      "author": "Dev Okafor",
+      "date": "2026-12-12",
+      "paragraphs": [
+        "OpenAI missed nearly all of its internal financial targets for November, with revenue in its core enterprise division falling 42 percent below projections, according to a report from The Wall Street Journal. The shortfall followed sluggish customer adoption of the company's GPT-6.2 Astra model. The weakness in business sales highlights mounting friction in monetizing large language models at enterprise scale, where commercial clients have grown more cautious about subscription commitments and integration expenses amid intense market competition.",
+        "Despite the revenue deceleration, OpenAI continues to target an initial public offering in the first half of 2027. Leadership view a public debut as essential to maintaining its capital reserves and sustaining research spending against well-funded rivals, most notably Anthropic. The slower sales figures arrive at a critical juncture for the company as it attempts to demonstrate sustainable commercial margins ahead of potential regulatory filings and public investor scrutiny."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 12, 2026",
+          "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
+        },
+        {
+          "label": "TechCrunch, Dec 12, 2026",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        }
+      ]
+    },
+    {
+      "slug": "ai2-releases-molmo-3-vision-models",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "Ai2 releases Molmo 3 open vision models with 3D spatial capabilities",
+      "dek": "The Allen Institute for AI introduced compact models that outperform frontier proprietary systems on depth estimation and object orientation benchmarks.",
+      "author": "Lena Fischer",
+      "date": "2026-12-12",
+      "paragraphs": [
+        "The Allen Institute for AI released Molmo 3, a new family of open-weight multimodal models designed to bring three-dimensional spatial understanding to compact architectures. Available in 4-billion and 8-billion parameter configurations, the open-source systems are trained to gauge physical distances, calculate surface orientations, and identify objects in three-dimensional space directly from two-dimensional image inputs, expanding capabilities previously restricted to proprietary systems.",
+        "According to evaluations released alongside the model family, Molmo 3 surpassed significantly larger commercial systems, including Google's Gemini 4 Argon and OpenAI's GPT-6 Astra, on standard depth estimation benchmarks. Ai2 highlighted that the model family's lightweight footprints and spatial processing precision make it particularly suited for deployment in local robotics controllers and autonomous hardware, where low-latency edge inference is necessary."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 12, 2026",
+          "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
+        }
+      ]
+    },
+    {
+      "slug": "uk-watchdog-releases-frontier-ai-safety-guidelines",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "UK AI Security Institute issues first guidelines for frontier models",
+      "dek": "The technical framework establishes procedures for monitoring, research disclosures, and risk documentation across leading commercial artificial intelligence labs.",
+      "author": "Priya Nair",
+      "date": "2026-12-12",
+      "paragraphs": [
+        "The UK AI Security Institute released its first three technical guidelines establishing formal governance standards for developers building frontier artificial intelligence systems. The documents detail specific requirements for continuous system monitoring, mandatory transparency in research reporting, and structured documentation of potential severe risks. The publication marks the first concrete operational framework issued by the British safety body since its inception.",
+        "While major artificial intelligence labs including OpenAI, Google DeepMind, and Anthropic participated in drafting consultations and submitted technical feedback, the institute emphasized that compliance with the guidelines does not constitute a certification of model safety. The agency cautioned that meeting the baseline procedural benchmarks represents a minimum requirement for operational hygiene rather than a definitive guarantee against catastrophic failures or emergent risks."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 12, 2026",
+          "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/"
+        }
+      ]
+    },
+    {
+      "slug": "study-reveals-shared-frontier-ai-data-supply-chain",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "Study identifies shared data suppliers across leading AI developers",
+      "dek": "Academic analysis shows OpenAI, Google, and Anthropic source training data from a concentrated group of common vendors, introducing single points of failure.",
+      "author": "Tomás Rivera",
+      "date": "2026-12-12",
+      "paragraphs": [
+        "Leading artificial intelligence labs rely on a highly concentrated network of third-party vendors for critical model training data, according to a research paper published on arXiv. After analyzing 1,950 corporate relationships across the artificial intelligence sector, researchers found that rival frontier developers, including OpenAI, Google, and Anthropic, frequently purchase human annotations and specialized training inputs from the exact same private suppliers.",
+        "The findings indicate that operational disruptions, security breaches, or data poisoning incidents at prominent data brokers such as Scale AI could simultaneously compromise multiple competitive models across the industry. The study also revealed that global artificial intelligence data supply chains have bifurcated into distinct geopolitical clusters centered primarily in the United States and China, raising systemic resilience concerns for Western foundational model developers."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 12, 2026",
+          "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/"
         }
       ]
     }
