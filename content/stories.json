@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -1961,6 +1961,90 @@
         {
           "label": "The Decoder, Dec 12, 2026",
           "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/"
+        }
+      ]
+    },
+    {
+      "slug": "openai-math-manuscripts-extended-riemann-proof",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "OpenAI releases 12 math manuscripts including extended Riemann proof",
+      "dek": "OpenAI published a collection of formal mathematics papers that includes a 150-page proposed proof of the extended Riemann hypothesis verified using the Lean proof assistant.",
+      "author": "Priya Nair",
+      "date": "2026-12-14",
+      "paragraphs": [
+        "OpenAI has published 12 mathematical manuscripts detailing machine-generated proofs across several long-standing open problems, headlined by a roughly 150-page proposed proof of the extended Riemann hypothesis. According to Massachusetts Institute of Technology mathematician Andrew Sutherland, the manuscripts successfully completed automated formal verification checks in the Lean interactive theorem prover, confirming their underlying logical steps adhere to formal mathematical rules.",
+        "The documents have drawn significant scrutiny from academic mathematicians evaluating the structure of the automated reasoning. Abhishek Saha, a professor of mathematics, observed that the extended Riemann manuscript reads like a psychedelic dream conjured up by a superhuman AI and noted that the exposition bears little resemblance to recognizable human mathematics, despite its technical consistency under automated formal verification."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 13, 2026",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-research-nanolize-code-reduction",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "Nvidia Research unveils Nanolize agent framework for code reduction",
+      "dek": "Nvidia has released Nanolize, an open-source framework using coordinated AI agents to rewrite existing codebases with up to 59 percent fewer lines while preserving functional tests.",
+      "author": "Dev Okafor",
+      "date": "2026-12-14",
+      "paragraphs": [
+        "Nvidia Research has published Nanolize, a method that employs multi-agent artificial intelligence workflows to rewrite bloated software repositories entirely from scratch. In benchmark testing conducted on open-source projects, the automated system reduced total code volume by an average of 45 to 59 percent while maintaining full operational capabilities and passing existing test suites without functional degradation.",
+        "To prevent autonomous agents from gaming automated benchmarks, Nanolize implements an internal firewall that strictly isolates the agent generating source code from the agent designing and executing the test suite. Nvidia has released the code on GitHub, targeting software maintainers seeking to reduce architectural overhead and technical debt across sprawling enterprise and open-source software libraries."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 13, 2026",
+          "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-survey-user-dependence-cognitive-risks",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "Anthropic survey reveals user anxiety over cognitive dependence on AI",
+      "dek": "A global survey of nearly 500,000 Claude users found that more than 200,000 unprompted respondents expressed concern over losing independent thinking skills through automated assistance.",
+      "author": "Lena Fischer",
+      "date": "2026-12-14",
+      "paragraphs": [
+        "Anthropic surveyed 490,074 Claude and Claude Code users across 180 countries to evaluate how model deployment affects daily workflows and what product priorities users expect. Roughly 215,000 participants raised the issue of excessive AI dependence without being explicitly prompted, highlighting growing personal and professional concern surrounding intellectual reliance on frontier assistant systems in regular professional tasks.",
+        "Among respondents who raised dependence concerns, 62 percent stated that they had already observed themselves or their peers relying too heavily on automated tools. Users frequently cited the fear of losing the ability to think independently as their primary apprehension, with participants concurrently naming robust safety research and proactive operational safeguards as their top request for future model development."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 13, 2026",
+          "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/"
+        },
+        {
+          "label": "TechCrunch, Dec 13, 2026",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        }
+      ]
+    },
+    {
+      "slug": "stanford-agent-teams-management-research",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "Stanford study shows human management models improve AI agent teams",
+      "dek": "Researchers found that configuring multi-agent systems using traditional human management hierarchies boosted complex math problem-solving rates to 78 percent while tripling operational compute costs.",
+      "author": "Jonas Weber",
+      "date": "2026-12-14",
+      "paragraphs": [
+        "Researchers at Stanford University applied decades of human organizational behavior and corporate management literature to the structural coordination of autonomous AI agent teams. In early benchmark evaluations, an agent collective structured under established organizational principles successfully solved 78 percent of a set of difficult mathematics problems, compared with a 35 percent success rate for agents operating entirely on their own.",
+        "The structured management approach introduced substantial computational overhead alongside its performance gains. Running the coordinated hierarchy cost nearly three times as much compute as operating a standard four-agent team, underscoring the practical trade-offs between structured delegation, error reduction, and overall token consumption when deploying autonomous AI systems across complex operational environments."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 13, 2026",
+          "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/"
         }
       ]
     }

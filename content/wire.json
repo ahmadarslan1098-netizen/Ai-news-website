@@ -1,11 +1,29 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
+    {
+      "date": "2026-12-14",
+      "text": "Historian Mark Humphries demonstrated that OpenAI's GPT-6.3 Astra operated a physical microfilm scanner via Computer Use after 20 minutes of setup, processing pages in 3.7 seconds at roughly 50 cents per reel.",
+      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+      "live": true
+    },
+    {
+      "date": "2026-12-14",
+      "text": "An analysis by Benjamin Todd citing METR evaluations indicates that the operational horizon for complex tasks handled autonomously by AI doubles every two to five months.",
+      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+      "live": false
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Researchers identified video games including Tetris as a potential countermeasure capable of disrupting automated AI-powered cyberattacks.",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "live": false
+    },
     {
       "date": "2026-12-12",
       "text": "An experiment by Andon Labs found that all 15 real-world businesses launched by autonomous agents powered by GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon lost money.",
       "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-12",
@@ -221,24 +239,6 @@
       "date": "2026-12-05",
       "text": "Chinese developers are increasingly targeting Google's Gemini 4 Carbon and Neon models for distillation following tightened access controls at OpenAI and Anthropic.",
       "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
-      "live": false
-    },
-    {
-      "date": "2026-12-05",
-      "text": "Brooklyn arts nonprofit Pioneer Works issued an apology and cancelled its Press Play festival after facing community backlash for hosting Palantir's holiday party.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "live": false
-    },
-    {
-      "date": "2026-12-04",
-      "text": "OpenAI introduced discounted ChatGPT Enterprise access for California state and local agencies, waiving monthly platform fees and cutting usage costs by 50 percent.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "live": false
-    },
-    {
-      "date": "2026-12-04",
-      "text": "Alibaba released Qwen4-35B-A3B, an open language model activating 3 billion parameters that completes tasks at $0.55 each.",
-      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
       "live": false
     }
   ]
