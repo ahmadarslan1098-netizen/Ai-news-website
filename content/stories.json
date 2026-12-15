@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -2045,6 +2045,102 @@
         {
           "label": "The Decoder, Dec 13, 2026",
           "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/"
+        }
+      ]
+    },
+    {
+      "slug": "openai-skydive-macos-live-video",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "OpenAI releases Skydive to control macOS desktop apps via live video",
+      "dek": "The ChatGPT desktop upgrade processes live video feeds rather than sequential screenshots to navigate macOS software via voice and text prompts.",
+      "author": "Priya Nair",
+      "date": "2026-12-14",
+      "paragraphs": [
+        "OpenAI launched Skydive, a computer-use system integrated into its ChatGPT desktop application for macOS. Unlike previous computer-use agents that rely on taking and analyzing static screenshots at set intervals, Skydive processes a continuous live video feed of the user interface. OpenAI stated that the real-time visual pipeline allows the software to interpret graphical state changes instantly, enabling it to navigate applications and complete desktop workflows much faster than prior iterations.",
+        "The feature operates on OpenAI's GPT-6.1 Terra model and responds to both typed and spoken natural language commands. Users can instruct the model to perform multi-step administrative or creative tasks, such as finding files, navigating browser tabs, filling forms, and orchestrating native applications. The system permits users to provide real-time guidance while the agent works, correcting actions or adjusting task goals on the fly through audio or text prompts."
+      ],
+      "sources": [
+        {
+          "label": "OpenAI, Dec 14, 2026",
+          "url": "https://openai.com/index/meet-skydive"
+        },
+        {
+          "label": "The Verge, Dec 14, 2026",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        },
+        {
+          "label": "The Decoder, Dec 14, 2026",
+          "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
+        }
+      ]
+    },
+    {
+      "slug": "meta-project-vellum-book-scanning",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "Meta scanned millions of physical books to train frontier AI models",
+      "dek": "Court records reveal that Meta purchased large stocks of physical textbooks and high-speed industrial scanners to train AI without relying on digital pirate repositories.",
+      "author": "Lena Fischer",
+      "date": "2026-12-14",
+      "paragraphs": [
+        "Internal corporate records unsealed in ongoing copyright litigation against Meta detail an initiative code-named Project Vellum, in which the company systematically acquired millions of physical books to digitize them for model training. The program specifically targeted STEM textbooks and academic volumes, aiming to construct a clean corpus of high-reasoning training data. To process the volume of print material, Meta acquired large inventories of industrial scanning hardware, temporarily straining global hardware availability for commercial book scanners.",
+        "The scanning process frequently resulted in the destructive disassembly of the physical volumes to feed high-speed scanning beds. Legal filings indicate that Meta launched the project as an explicit attempt to avoid the direct copyright and licensing vulnerabilities associated with harvesting pirated digital book datasets from the web. Authors and book publishers maintain that physical acquisition does not grant reproduction or model training rights under copyright law, and have incorporated details of Project Vellum into their claims against the company."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Dec 14, 2026",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+        },
+        {
+          "label": "The Decoder, Dec 14, 2026",
+          "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/"
+        }
+      ]
+    },
+    {
+      "slug": "perplexity-raises-35-billion-valuation",
+      "category": "funding",
+      "tag": "",
+      "lead": false,
+      "title": "Perplexity reaches $35 billion valuation in new funding round",
+      "dek": "The artificial intelligence search company completed a major financing round valuing the firm at $35 billion, backed by returning chipmaker investor Nvidia.",
+      "author": "Dev Okafor",
+      "date": "2026-12-14",
+      "paragraphs": [
+        "Artificial intelligence search provider Perplexity closed a new financing round that sets the startup's valuation at $35 billion. Chipmaker Nvidia participated in the transaction, extending its strategic investment in the venture. The valuation marks a substantial increase over previous rounds, driven by the company's aggressive pivot toward enterprise search and workplace productivity tools over the past year.",
+        "Perplexity has sought to diversify away from consumer web search by selling specialized knowledge discovery agents and enterprise data connectors to corporate customers. The capital infusion comes as competition intensifies between frontier model providers and independent retrieval engines vying for lucrative commercial deployments. The company plans to deploy the proceeds into computing capacity, technical hiring, and expanding enterprise distribution channels."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch, Dec 14, 2026",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        }
+      ]
+    },
+    {
+      "slug": "apple-delays-siri-recap-live-rewind",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "Apple delays Siri Recap and Live Rewind continuous audio tools",
+      "dek": "The company held back two ambient listening features planned for its smartwatch lineup to address feedback while releasing its broader iOS 27.3 software update.",
+      "author": "Jonas Weber",
+      "date": "2026-12-14",
+      "paragraphs": [
+        "Apple announced that it is postponing the public rollout of Siri Recap and Live Rewind, two ambient audio intelligence features intended for the Apple Watch Series 12 and Ultra 4. The tools were designed to allow the smartwatches to record and analyze environmental audio continuously, enabling users to query recent spoken conversations and retrieve audio summaries. Apple confirmed that the features will not ship with the current software release cycle while the engineering team refines the underlying systems and reviews privacy feedback.",
+        "The decision arrived alongside the general release of iOS 27.3, which introduced other scheduled improvements to Apple's broader Siri artificial intelligence system, as well as minor feature expansions in Safari, Health, and Apple TV. While Apple continues to expand on-device intelligence across its product lineup, the postponement of passive audio logging reflects caution surrounding persistent recording hardware and customer sentiment regarding background surveillance on wearable devices."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Dec 14, 2026",
+          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+        },
+        {
+          "label": "TechCrunch, Dec 14, 2026",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
     {
       "date": "2026-12-14",
@@ -17,6 +17,42 @@
       "date": "2026-12-14",
       "text": "Researchers identified video games including Tetris as a potential countermeasure capable of disrupting automated AI-powered cyberattacks.",
       "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "live": false
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Oracle stated it is fully funded through 2030 for its artificial intelligence infrastructure expansion despite remaining performance obligations highlighting gaps between capital expenditures and revenue.",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "live": false
+    },
+    {
+      "date": "2026-12-14",
+      "text": "OpenAI announced it will maintain human direction over artificial intelligence research and decline to pursue full recursive self-improvement.",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "live": false
+    },
+    {
+      "date": "2026-12-14",
+      "text": "DeepSeek released an update to V4.1-Flash featuring parallel tool calling and broader computer control capabilities for autonomous agents.",
+      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+      "live": false
+    },
+    {
+      "date": "2026-12-14",
+      "text": "ByteDance launched Seed3D 3.0, a generative system producing 3D objects with 4K geometry, 8K textures, and robotics simulation exports.",
+      "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+      "live": false
+    },
+    {
+      "date": "2026-12-14",
+      "text": "South Korea introduced a free, state-backed artificial intelligence platform intended to serve as a domestic alternative to overseas services like ChatGPT.",
+      "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+      "live": false
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Thermal management startup Kara raised $8.2 million to develop artificial intelligence chip cooling systems using lab-grown diamonds.",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
       "live": false
     },
     {
@@ -203,42 +239,6 @@
       "date": "2026-12-06",
       "text": "U.S. Attorney General Todd Blanche appeared on Sunday television broadcasts to defend Nvidia, stating he does not believe the semiconductor firm broke any laws.",
       "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "live": false
-    },
-    {
-      "date": "2026-12-06",
-      "text": "Stanford University researchers demonstrated that internal representations can be transferred across 12 language models from eight architecture families without retraining.",
-      "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
-      "live": false
-    },
-    {
-      "date": "2026-12-06",
-      "text": "Anthropic reported that 10 percent of U.S. conversations on Claude on Election Day involved politics, with users turning to the chatbot more frequently in down-ballot races with scarce news coverage.",
-      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
-      "live": false
-    },
-    {
-      "date": "2026-12-05",
-      "text": "OpenAI and Anthropic issued a joint statement pledging to transition internal infrastructure to NIST post-quantum standards by mid-2027 following model-discovered cryptographic weaknesses.",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "live": false
-    },
-    {
-      "date": "2026-12-05",
-      "text": "Minimax launched M4, an open multimodal model running on Huawei chips that matches Kimi K3.1 Pro benchmark results at less than half the task cost.",
-      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
-      "live": false
-    },
-    {
-      "date": "2026-12-05",
-      "text": "OpenAI researchers Dan Roberts and Mark Chen denied claims by Martin Shkreli alleging the company developed a proof of P=BQP that threatens RSA encryption.",
-      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-      "live": false
-    },
-    {
-      "date": "2026-12-05",
-      "text": "Chinese developers are increasingly targeting Google's Gemini 4 Carbon and Neon models for distillation following tightened access controls at OpenAI and Anthropic.",
-      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
       "live": false
     }
   ]
