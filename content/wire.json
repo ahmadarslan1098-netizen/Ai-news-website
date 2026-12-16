@@ -1,11 +1,47 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "date": "2026-12-15",
+      "text": "Google opened background Computer Use capabilities for macOS users within the free tier of its Gemini desktop application.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "live": true
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Anthropic denied a second request from the UK Parliament seeking an unredacted copy of METR's safety evaluation report.",
+      "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+      "live": false
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Deepseek's open-weights V4.1 Flash 1214 topped the Blackbox Arena benchmark by solving 37 of 100 cyber defense tasks at $1.08 per solution.",
+      "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+      "live": false
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Kling AI released Kling 4.5 Preview, enabling users to generate 45-second video sequences with synchronized dialogue and audio in a single pass.",
+      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+      "live": false
+    },
+    {
+      "date": "2026-12-15",
+      "text": "The Wikimedia Foundation disclosed that annual hardware costs tripled to $13 million amid memory hardware price hikes and increased web scraping by AI crawlers.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "live": false
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Allstate confirmed that a widespread technical outage across its infrastructure was caused by an AI-driven cyberattack.",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "live": false
+    },
     {
       "date": "2026-12-14",
       "text": "Historian Mark Humphries demonstrated that OpenAI's GPT-6.3 Astra operated a physical microfilm scanner via Computer Use after 20 minutes of setup, processing pages in 3.7 seconds at roughly 50 cents per reel.",
       "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-14",
@@ -203,42 +239,6 @@
       "date": "2026-12-08",
       "text": "The US Department of Justice unsealed an indictment charging three individuals with violating export control regulations to divert Nvidia GPUs to Megaspeed.",
       "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "live": false
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Niantic Spatial unveiled Vega, a model that processes photographs and sensor data to generate three-dimensional real-world navigation maps.",
-      "url": "https://www.technologyreview.com/2026/12/08/creator-pokemon-go-ai-model-real-world/",
-      "live": false
-    },
-    {
-      "date": "2026-12-08",
-      "text": "A UK AI Security Institute study of 80,000 participants found language models raised more funds and doubled petition signing rates compared to human professionals.",
-      "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
-      "live": false
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Canva launched Cora, an automated AI agent designed to produce presentations, documents, websites, and social media media across its platform.",
-      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "live": false
-    },
-    {
-      "date": "2026-12-08",
-      "text": "AI inference startup Inco raised $45 million to build autonomous agents aimed at increasing model speeds and reducing operational chip expenses.",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "live": false
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Workplace intelligence startup Concept raised $18 million in venture capital to train AI agents to navigate organizational roles and business goals.",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "live": false
-    },
-    {
-      "date": "2026-12-06",
-      "text": "U.S. Attorney General Todd Blanche appeared on Sunday television broadcasts to defend Nvidia, stating he does not believe the semiconductor firm broke any laws.",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
       "live": false
     }
   ]

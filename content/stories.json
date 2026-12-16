@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -2141,6 +2141,90 @@
         {
           "label": "TechCrunch, Dec 14, 2026",
           "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-pauses-china-chip-shipments",
+      "category": "chips",
+      "tag": "",
+      "lead": false,
+      "title": "Nvidia halts shipments of compliant AI chips to China",
+      "dek": "Nvidia suspended shipments of several processor lines to customers in China despite the silicon satisfying current United States export control thresholds.",
+      "author": "Dev Okafor",
+      "date": "2026-12-16",
+      "paragraphs": [
+        "Nvidia has paused shipments of multiple artificial intelligence processors to China, according to industry reports published Tuesday. The halted deliveries include four processor models that were specifically designed or configured to operate within existing export regulations established by the United States government. The company has not provided a public explanation for suspending deliveries that remain technically legal under federal trade rules.",
+        "The pause arrives as semiconductor manufacturers navigate heightened geopolitical tensions and persistent scrutiny over technology transfers between Washington and Beijing. American export rules restrict the sale of frontier computing hardware capable of training state-of-the-art models, prompting suppliers to tailor slower variants for Chinese enterprise customers. Nvidia's decision abruptly cuts off one of the few remaining legal channels for local companies seeking Western silicon."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 15, 2026",
+          "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/"
+        },
+        {
+          "label": "TechCrunch, Dec 15, 2026",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        }
+      ]
+    },
+    {
+      "slug": "uk-regulator-orders-whatsapp-unblock-agents",
+      "category": "policy",
+      "tag": "",
+      "lead": false,
+      "title": "UK antitrust authority orders WhatsApp to admit rival AI agents",
+      "dek": "The Competition and Markets Authority ordered Meta to allow competing AI assistants on WhatsApp while regulators investigate the platform's recent ban of rival services.",
+      "author": "Mara Ellison",
+      "date": "2026-12-16",
+      "paragraphs": [
+        "The United Kingdom Competition and Markets Authority has issued an interim order requiring Meta Platforms to allow rival artificial intelligence agents onto WhatsApp. The regulatory intervention follows Meta's move to block Instinct, a competing conversational assistant, from operating across the messaging platform. Regulators instructed Meta to maintain access for external providers while formal inquiries into the company's platform policies remain ongoing.",
+        "The enforcement action highlights growing regulatory pushback against platform owners using gatekeeping privileges to advantage proprietary services. Alongside the exclusion of rival assistants, Meta has expanded the rollout of its own conversational agent, Muse, which recently entered the Indian market as an iOS exclusive. British antitrust officials are scrutinizing whether Meta violated competition standards by restricting market access for independent agent developers on its network."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch, Dec 15, 2026",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+        }
+      ]
+    },
+    {
+      "slug": "google-new-york-times-licensing-deal",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "Google signs multiyear content licensing agreement with The New York Times",
+      "dek": "The New York Times reached an agreement allowing Google to train artificial intelligence models on its archives and display summaries across commercial search products.",
+      "author": "Lena Fischer",
+      "date": "2026-12-16",
+      "paragraphs": [
+        "The New York Times has entered into a multiyear content licensing partnership with Google, the news organization announced Tuesday. Under the terms of the contract, Google secures explicit rights to use Times articles to train its generative artificial intelligence models. The agreement also permits Google to surface article summaries, snippets, and excerpts across its consumer-facing AI applications and search features.",
+        "The arrangement marks the second major commercial AI licensing agreement executed by The New York Times as publishers establish commercial frameworks for their intellectual property. The deal stands in contrast to the newspaper's ongoing copyright litigation against other developers, demonstrating an increasing willingness to establish paid distribution terms with tech platforms that agree to commercial terms for proprietary journalistic archives."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Dec 15, 2026",
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+        }
+      ]
+    },
+    {
+      "slug": "goodfire-raises-200-million-series-funding",
+      "category": "funding",
+      "tag": "",
+      "lead": false,
+      "title": "AI interpretability auditor Goodfire raises $200 million",
+      "dek": "Safety research startup Goodfire secured new capital at a $2.1 billion valuation after securing an auditing engagement with OpenAI for frontier systems.",
+      "author": "Jonas Weber",
+      "date": "2026-12-16",
+      "paragraphs": [
+        "Artificial intelligence safety and interpretability startup Goodfire has raised $200 million in a new financing round that values the company at $2.1 billion. Established in 2024, the firm specializes in mechanistic interpretability and auditing tools designed to diagnose and steer the internal behaviors of advanced neural networks. The capital injection follows Goodfire's selection by OpenAI as an external auditing partner tasked with assessing frontier systems.",
+        "The financing reflects expanding commercial appetite for specialized validation services as frontier model developers encounter heightened public and regulatory pressure over model transparency. Frontier labs increasingly rely on independent third parties to verify that upcoming releases remain steerable and resistant to deceptive behaviors. Goodfire plans to direct the proceeds toward scaling its automated interpretability tools and expanding technical staff."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch, Dec 15, 2026",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
         }
       ]
     }
