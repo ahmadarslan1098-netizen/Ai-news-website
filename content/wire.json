@@ -1,11 +1,47 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "date": "2026-12-17",
+      "text": "Physical Intelligence unveiled its π1 robotics model, extending task horizons to nearly seven minutes during internal evaluation.",
+      "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+      "live": true
+    },
+    {
+      "date": "2026-12-17",
+      "text": "OpenAI detailed dynamic weird machine programming, a technique enabling GPT-6 Cyber to adapt exploit code in real time to target memory conditions.",
+      "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+      "live": false
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Arm, Anthropic, and Janelia Research Campus announced plans to expand the Model Hardware Standard for AI agent control across robotics and industrial networks.",
+      "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+      "live": false
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Adobe introduced settings in Photoshop and Lightroom allowing creative professionals to completely disable generative artificial intelligence features.",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "live": false
+    },
+    {
+      "date": "2026-12-17",
+      "text": "OpenAI's planned donut-shaped AI speaker has slipped to March or April amid hardware supply chain delays and an enterprise repositioning.",
+      "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+      "live": false
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Anthropic introduced a quick write beta feature in the Claude desktop app allowing users to dictate text directly into external applications.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "live": false
+    },
     {
       "date": "2026-12-15",
       "text": "Google opened background Computer Use capabilities for macOS users within the free tier of its Gemini desktop application.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-15",
@@ -203,42 +239,6 @@
       "date": "2026-12-10",
       "text": "Nvidia plans to retain ownership of cloud computing hardware supplied to regional providers to prevent chip diversion, CEO Jensen Huang told the US House Intelligence Committee.",
       "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "live": false
-    },
-    {
-      "date": "2026-12-10",
-      "text": "OpenAI pledged up to $100 million in loans to the San Francisco Housing Accelerator Fund to assist stalled local residential development projects.",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "live": false
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Black Forest Labs acquired Zurich-based startup mimic robotics to launch an industrial robotics division with more than 60 engineers.",
-      "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
-      "live": false
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Black Forest Labs released Flung 8B, a diffusion-based language model that generates up to 6.5 tokens per pass by shaping text from noise.",
-      "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
-      "live": false
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Apple updated its HomeView smart display to Software Version 27.3, enabling voice interactions with third-party conversational services including ChatGPT, Claude, and Gemini.",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "live": false
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Meta FAIR introduced the Universal Brain Model, a single foundation model trained on 113,100 hours of neural data across five recording modalities.",
-      "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
-      "live": false
-    },
-    {
-      "date": "2026-12-08",
-      "text": "The US Department of Justice unsealed an indictment charging three individuals with violating export control regulations to divert Nvidia GPUs to Megaspeed.",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
       "live": false
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -2225,6 +2225,98 @@
         {
           "label": "TechCrunch, Dec 15, 2026",
           "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+        }
+      ]
+    },
+    {
+      "slug": "google-settles-ftc-child-privacy-probe-for-1-billion",
+      "category": "policy",
+      "tag": "",
+      "lead": false,
+      "title": "Google settles FTC child privacy probe for $1 billion",
+      "dek": "Google agreed to pay a record $1 billion regulatory settlement and will permit schools to disable AI search features after violating children's online privacy rules.",
+      "author": "Lena Fischer",
+      "date": "2026-12-17",
+      "paragraphs": [
+        "Google has agreed to pay a $1 billion penalty to settle Federal Trade Commission allegations that it violated online privacy protections for children. The sanction represents the largest monetary penalty ever levied in the United States for violations of children's digital privacy statutes. Under the terms of the settlement, the company will introduce configuration options allowing schools and parents to opt out of AI-generated responses in Google Search.",
+        "The regulatory inquiry focused in part on the rollout of Google's Gemini chatbot. The FTC alleged that the company activated Gemini access for accounts belonging to children under the age of 13 without obtaining verified parental consent. In response to the settlement, Google will establish an AI-free version of its standard search interface configured specifically for participating schools and student accounts."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 17, 2026",
+          "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/"
+        }
+      ]
+    },
+    {
+      "slug": "senate-probes-banned-nvidia-chip-pipeline-to-china",
+      "category": "chips",
+      "tag": "",
+      "lead": false,
+      "title": "Senate examines $1.2 billion diversion of banned Nvidia chips to China",
+      "dek": "Lawmakers pressed Commerce Secretary Howard Lutnick following reports that a Taiwan network diverted banned Nvidia Blackwell Ultra processors to Chinese buyers.",
+      "author": "Tomás Rivera",
+      "date": "2026-12-17",
+      "paragraphs": [
+        "Internal United States government documents indicate an illicit distribution network routed at least $1.2 billion worth of advanced artificial intelligence hardware to China through Taiwan. The diverted shipments included Nvidia Blackwell Ultra processors, which are subject to strict export bans administered by federal regulators. Lawmakers are investigating why the Commerce Department under Secretary Howard Lutnick did not place targeted intermediary entities on sanctions watchlists during the diversion period.",
+        "Testifying before the Senate Banking Committee on Thursday, Lutnick dismissed the allegations as false while facing sharp questioning from committee members. Senators pressed the secretary on why Commerce officials delayed blacklisting a firm named Megaspeed despite four separate national security agencies recommending formal enforcement action. In a related step, congressional leaders have ordered members of Nvidia's board of directors to appear for public hearings on chip diversion next year."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 17, 2026",
+          "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/"
+        },
+        {
+          "label": "TechCrunch, Dec 17, 2026",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+        },
+        {
+          "label": "TechCrunch, Dec 17, 2026",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+        }
+      ]
+    },
+    {
+      "slug": "google-releases-gemini-live-speech-models",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "Google releases Gemini Live 1 and Duplex 1 voice models",
+      "dek": "Google launched two conversational speech models designed for production agents and parallel audio-video interaction across more than 70 languages.",
+      "author": "Priya Nair",
+      "date": "2026-12-17",
+      "paragraphs": [
+        "Google released Gemini Live 1 and Gemini Live Duplex 1, a pair of specialized voice models constructed on the Gemini 4 Live foundation. Live 1 focuses on production deployment for conversational voice agents, offering multilingual support across more than 70 languages. The systems are designed to expand real-time speech interaction capabilities for developer applications, enterprise customer workflows, and interactive consumer services.",
+        "The companion Gemini Live Duplex 1 model departs from conventional alternating conversational turns by concurrently handling incoming audio, video feeds, and generated speech output. Benchmark evaluations by Artificial Analysis ranked Duplex 1 in first place on its Speech-to-Speech Index following the parallel processing demonstration. The release marks an effort by Google to expand native multimodal interaction for low-latency operational environments."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 17, 2026",
+          "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/"
+        }
+      ]
+    },
+    {
+      "slug": "states-sue-frontier-ai-developers-over-ultrahazardous-activi",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "Four states sue leading AI labs over ultrahazardous development",
+      "dek": "State attorneys general filed suit against OpenAI, Anthropic, Google, Meta, and SpaceX seeking to halt the development of frontier artificial intelligence models.",
+      "author": "Dev Okafor",
+      "date": "2026-12-17",
+      "paragraphs": [
+        "Four United States attorneys general have filed a joint lawsuit against major artificial intelligence developers including OpenAI, Anthropic, Google, Meta, and SpaceX. The complaint alleges that ongoing work on increasingly capable frontier models constitutes an ultrahazardous activity that poses an imminent threat to public safety. The litigation asks the court to halt development until enforceable oversight mechanisms and mandatory danger-mitigation frameworks are established.",
+        "The legal challenge highlights growing state-level intervention into frontier laboratory practices amid federal regulatory stalemates. The filing coincided with sworn statements from former OpenAI and Anthropic safety researchers alleging that commercial pressures and employee financial incentives led companies to relax internal safety standards. State officials argue that frontier model training and autonomous capabilities require strict liability standards similar to those applied to hazardous physical industrial operations."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Dec 16, 2026",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+        },
+        {
+          "label": "TechCrunch, Dec 16, 2026",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
         }
       ]
     }
