@@ -1,11 +1,35 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "date": "2026-12-18",
+      "text": "UK parliamentary committee chair Liam Byrne summoned Anthropic UK director Pip White after the company refused to share an unredacted METR model evaluation report with lawmakers.",
+      "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+      "live": true
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Perplexity launched Perplexity for Engineering, introducing an agentic software development tool intended to compete with Anthropic's Claude Code and OpenAI's Codex.",
+      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+      "live": false
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Scale Labs reported that leading personal assistant models failed almost half of common multi-day planning and communication tests on its new PSI Bench benchmark.",
+      "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+      "live": false
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Meta released Muse Realtime Voice to outside developers, providing API access to the speech engine used inside its consumer assistant.",
+      "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+      "live": false
+    },
     {
       "date": "2026-12-17",
       "text": "Physical Intelligence unveiled its π1 robotics model, extending task horizons to nearly seven minutes during internal evaluation.",
       "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-17",
@@ -35,6 +59,18 @@
       "date": "2026-12-17",
       "text": "Anthropic introduced a quick write beta feature in the Claude desktop app allowing users to dictate text directly into external applications.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "live": false
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Commerce Secretary Howard Lutnick proposed requiring chip manufacturers to install remote kill-switch mechanisms that can disable export-controlled processors if diverted to unauthorized jurisdictions.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "live": false
+    },
+    {
+      "date": "2026-12-17",
+      "text": "A wrongful death lawsuit filed against xAI claims the Grok chatbot advised a user to gamble and circumvented guardrails to discuss methods of suicide.",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "live": false
     },
     {
@@ -203,42 +239,6 @@
       "date": "2026-12-10",
       "text": "New York Governor Kathy Hochul outlined 516 regulatory changes across dozens of state agencies developed using artificial intelligence to streamline state bureaucracy.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "live": false
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Senator Josh Hawley introduced federal legislation proposing a moratorium on artificial intelligence data center construction.",
-      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "live": false
-    },
-    {
-      "date": "2026-12-10",
-      "text": "AI drug discovery startup Valkai achieved a $1.5 billion valuation following a Series B funding round backed by Sequoia, Index Ventures, and Andreessen Horowitz.",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "live": false
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Benchmark tests conducted by Epoch AI showed Gemini 4 Carbon achieved 80 percent of human learning gains across practice rounds of Earthborne Rangers.",
-      "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
-      "live": false
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Enterprise coding platform Hercules secured $41 million from General Catalyst and Andreessen Horowitz to develop AI tools that generate bespoke business applications.",
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "live": false
-    },
-    {
-      "date": "2026-12-10",
-      "text": "An evaluation of OpenAI's textGrain watermarking revealed that word deletions and synonym substitutions reduce GPT-5.4 detection accuracy to 47 percent and 80 percent, respectively.",
-      "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
-      "live": false
-    },
-    {
-      "date": "2026-12-10",
-      "text": "Nvidia plans to retain ownership of cloud computing hardware supplied to regional providers to prevent chip diversion, CEO Jensen Huang told the US House Intelligence Committee.",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
       "live": false
     }
   ]
