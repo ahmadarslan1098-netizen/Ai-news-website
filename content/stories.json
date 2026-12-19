@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -2413,6 +2413,86 @@
         {
           "label": "The Decoder, Dec 18, 2026",
           "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+        }
+      ]
+    },
+    {
+      "slug": "deepmind-safety-lead-neel-nanda-resigns-warns-on-ai-control",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "Google DeepMind safety researcher resigns with warning over AI control",
+      "dek": "Neel Nanda steps down from Google DeepMind to join METR, warning that chain-of-thought monitoring will soon fail as frontier models move reasoning internally.",
+      "author": "Lena Fischer",
+      "date": "2026-12-19",
+      "paragraphs": [
+        "Neel Nanda, the head of Google DeepMind's interpretability team, has resigned from the company to join the evaluation and safety research organization METR. Upon his departure, Nanda warned that the field could soon lose control over advanced artificial intelligence systems as models shift their reasoning processes away from visible steps.",
+        "Nanda cautioned that monitoring models via chain-of-thought prompts may provide only three to 12 months of viable oversight before smarter models conduct the bulk of their reasoning internally. He urged governments to act quickly to establish binding safety regulations while a narrow window for intervention remains open."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 19, 2026",
+          "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-blocks-claude-users-from-pretraining-research",
+      "category": "policy",
+      "tag": "",
+      "lead": false,
+      "title": "Anthropic moves to block public Claude users from pretraining research",
+      "dek": "Anthropic will restrict customer access to pretraining research starting with its next flagship model while continuing internal development work without limits.",
+      "author": "Dev Okafor",
+      "date": "2026-12-19",
+      "paragraphs": [
+        "Anthropic plans to block user prompts and workflows related to pretraining large language models beginning with its next Claude Opus release. The company has already begun curbing these capabilities during the training phase of its upcoming systems, aiming to prevent public versions of Claude from becoming significantly better at automated AI research than its current frontier baseline.",
+        "The restrictions apply exclusively to external users and API customers, while Anthropic's internal research teams remain exempt from the constraints. The discrepancy has drawn pushback from researchers who question whether commercial protectionism or safety considerations prompted the asymmetrical policy."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 19, 2026",
+          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+        }
+      ]
+    },
+    {
+      "slug": "meta-releases-muse-glimmer-open-model",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "Meta releases Muse Glimmer 1.5 for local consumer hardware",
+      "dek": "Meta introduces Muse Glimmer 1.5, a 30-billion-parameter open model designed to run on a single graphics card with 24 gigabytes of memory.",
+      "author": "Jonas Weber",
+      "date": "2026-12-19",
+      "paragraphs": [
+        "Meta has released Muse Glimmer 1.5, an open-weight model containing 30 billion parameters engineered to operate entirely on a single graphics card equipped with 24 gigabytes of memory. The hardware footprint allows developers to run inference locally on high-end consumer hardware rather than relying on distributed cloud clusters.",
+        "Evaluations from Artificial Analysis show the system outperforming all other open models under 50 billion parameters. Meta reported that the most notable performance improvements in the new architecture appeared in agentic coding evaluations."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 19, 2026",
+          "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+        }
+      ]
+    },
+    {
+      "slug": "ftc-doj-require-antitrust-filings-for-reverse-acquihires",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "US regulators mandate antitrust reviews for tech reverse acquihires",
+      "dek": "The FTC and DOJ issue joint policy guidelines requiring technology companies to submit talent-and-licensing transactions to federal merger scrutiny.",
+      "author": "Mara Ellison",
+      "date": "2026-12-18",
+      "paragraphs": [
+        "The Federal Trade Commission and the Department of Justice issued a joint policy statement declaring that so-called reverse acquihire transactions must be reported for antitrust review. The regulatory maneuver has become a primary structure for tech incumbents seeking to acquire startup intellectual property and core engineering teams while avoiding standard merger review procedures.",
+        "Federal regulators stated that deals packaging team hires alongside technology assets or licensing rights will face the same regulatory hurdles as conventional mergers. The enforcement guidelines target transactions across the artificial intelligence sector, where leading providers have routinely absorbed rival founding teams through restructured hiring arrangements."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Dec 18, 2026",
+          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
         }
       ]
     }

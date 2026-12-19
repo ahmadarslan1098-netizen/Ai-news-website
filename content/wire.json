@@ -1,11 +1,29 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "date": "2026-12-19",
+      "text": "Anthropic released Rattle, an experimental Rust-inspired language engineered to formally verify code correctness down to machine-level instructions.",
+      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+      "live": true
+    },
+    {
+      "date": "2026-12-19",
+      "text": "A study showed multi-agent networks fall into bureaucratic loops and resource depletion, with thousands of Anthropic Claude agents exhausting shared GitHub quotas for nearly a third of a day.",
+      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+      "live": false
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Federal ATF officials warned that local police adoption of the Revelen AI ballistics system risks fragmenting the national NIBIN database when departments bypass federal record submissions.",
+      "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+      "live": false
+    },
     {
       "date": "2026-12-18",
       "text": "UK parliamentary committee chair Liam Byrne summoned Anthropic UK director Pip White after the company refused to share an unredacted METR model evaluation report with lawmakers.",
       "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-18",
@@ -23,6 +41,24 @@
       "date": "2026-12-18",
       "text": "Meta released Muse Realtime Voice to outside developers, providing API access to the speech engine used inside its consumer assistant.",
       "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+      "live": false
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Microsoft accelerated its deadline to migrate core products to quantum-safe encryption to the end of 2027, citing research on AI-enabled cryptographic attacks.",
+      "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+      "live": false
+    },
+    {
+      "date": "2026-12-18",
+      "text": "OpenAI introduced Windows desktop support for its Skydive computer-control voice feature and temporarily expanded availability beyond Pro subscriptions.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "live": false
+    },
+    {
+      "date": "2026-12-18",
+      "text": "The Electronic Frontier Foundation launched a free browser extension to block AI summaries on Google and Bing search engines while urging Google to introduce native opt-out controls.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "live": false
     },
     {
@@ -203,42 +239,6 @@
       "date": "2026-12-11",
       "text": "Mozilla engineers resolved 146 Firefox security vulnerabilities during a three-week trial using an internal deployment of GPT-6 Cyber.",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "live": false
-    },
-    {
-      "date": "2026-12-11",
-      "text": "OpenAI disclosed that the top 10 percent of query workloads consume an average of 2.9 watt-hours of electricity compared to 0.33 watt-hours for standard requests.",
-      "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
-      "live": false
-    },
-    {
-      "date": "2026-12-11",
-      "text": "Alibaba's Qwen research group introduced Qwen-SVG, an experimental model that outputs editable animation, vector illustrations, and CodeAudio files directly as executable code.",
-      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
-      "live": false
-    },
-    {
-      "date": "2026-12-11",
-      "text": "Incoming Senate Banking Committee chair Elizabeth Warren said executives should face civil and criminal penalties for harms caused by deployed artificial intelligence models.",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "live": false
-    },
-    {
-      "date": "2026-12-11",
-      "text": "Google updated its SynthID Detector service to identify Coalition for Content Provenance and Authenticity metadata alongside proprietary watermarks.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "live": false
-    },
-    {
-      "date": "2026-12-11",
-      "text": "Data center cooling startup Karman raised $320 million to produce 10-megawatt heat pumps capable of replacing five conventional chillers.",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "live": false
-    },
-    {
-      "date": "2026-12-10",
-      "text": "New York Governor Kathy Hochul outlined 516 regulatory changes across dozens of state agencies developed using artificial intelligence to streamline state bureaucracy.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
       "live": false
     }
   ]
