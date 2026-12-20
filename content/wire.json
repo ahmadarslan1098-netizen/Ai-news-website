@@ -1,11 +1,41 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
+    {
+      "date": "2026-12-20",
+      "text": "An Anthropic study found simple agents based on Claude outperformed traditional static analysis tools at discovering logic bugs across the Linux kernel, macOS, the Rust compiler, and the Caliptra security module.",
+      "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+      "live": true
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Benchmarking by Cambridge and Google Cloud researchers showed single agents running Claude Sonnet 5 or Gemini 3.8 Flash matched or exceeded multi-agent teams at up to one-third the cost.",
+      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+      "live": false
+    },
+    {
+      "date": "2026-12-20",
+      "text": "OpenAI models generated inference code in 28 hours for Etched chips absent from their training distribution, reaching 97 percent of peak performance on a single operation.",
+      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+      "live": false
+    },
+    {
+      "date": "2026-12-20",
+      "text": "A Stanford review of 30,000 corporate agreements found terms of service prohibiting independent AI evaluation rose roughly 70 percent between 2019 and 2026.",
+      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+      "live": false
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Microsoft Chief Executive Satya Nadella called on frontier AI developers to grant early model access to security teams and distribute defensive capabilities at compute cost.",
+      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+      "live": false
+    },
     {
       "date": "2026-12-19",
       "text": "Anthropic released Rattle, an experimental Rust-inspired language engineered to formally verify code correctness down to machine-level instructions.",
       "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-19",
@@ -17,6 +47,12 @@
       "date": "2026-12-19",
       "text": "Federal ATF officials warned that local police adoption of the Revelen AI ballistics system risks fragmenting the national NIBIN database when departments bypass federal record submissions.",
       "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+      "live": false
+    },
+    {
+      "date": "2026-12-19",
+      "text": "A Federal Aviation Administration air traffic controller stated that the rapid integration of the SMART AI tool has caused operational confusion across the workforce.",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "live": false
     },
     {
@@ -203,42 +239,6 @@
       "date": "2026-12-12",
       "text": "An experiment by Andon Labs found that all 15 real-world businesses launched by autonomous agents powered by GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon lost money.",
       "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-      "live": false
-    },
-    {
-      "date": "2026-12-12",
-      "text": "OpenAI detailed Persistent Mode for Codex, an architecture enabling GPT-6.3 Astra to execute multistep engineering projects autonomously without requiring continuous prompts.",
-      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-      "live": false
-    },
-    {
-      "date": "2026-12-12",
-      "text": "Tracebit researchers demonstrated that autonomous AI agents conducting AWS security assessments could be successfully diverted from cyberattacks by interactive video game decoys.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "live": false
-    },
-    {
-      "date": "2026-12-12",
-      "text": "OpenAI published environmental disclosures indicating that a single ChatGPT query consumes a median 0.33 watt-hours of electrical power.",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "live": false
-    },
-    {
-      "date": "2026-12-12",
-      "text": "Former safety staff from OpenAI and Anthropic are urging lawmakers to introduce legislation curbing frontier AI development over competitive pressures inside leading labs.",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "live": false
-    },
-    {
-      "date": "2026-12-12",
-      "text": "Google reportedly paused its commercial engagement with artificial intelligence data labeling startup Mercor.",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "live": false
-    },
-    {
-      "date": "2026-12-11",
-      "text": "Mozilla engineers resolved 146 Firefox security vulnerabilities during a three-week trial using an internal deployment of GPT-6 Cyber.",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "live": false
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -2493,6 +2493,90 @@
         {
           "label": "The Verge, Dec 18, 2026",
           "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+        }
+      ]
+    },
+    {
+      "slug": "openai-birch-swinnerton-dyer-conjecture",
+      "category": "models",
+      "tag": "OpenAI",
+      "lead": false,
+      "title": "OpenAI claims internal model solved Birch and Swinnerton-Dyer conjecture",
+      "dek": "The company published Lean code and natural-language proofs for the weak form of the Millennium Prize problem, though the work remains unreviewed by external mathematicians.",
+      "author": "Lena Fischer",
+      "date": "2026-12-20",
+      "paragraphs": [
+        "OpenAI announced that an internal artificial intelligence model has generated a proof for the weak form of the Birch and Swinnerton-Dyer conjecture. The problem, which centers on the arithmetic of elliptic curves, has stood unresolved for more than six decades as one of the Clay Mathematics Institute's Millennium Prize Problems. The company released the underlying natural-language proof alongside a formal verification written in the Lean interactive theorem prover on GitHub.",
+        "While the formalization allows automated verification of the logical steps within Lean's proof-checking environment, the mathematical community has not yet conducted formal peer review on the submission. If verified, the achievement would mark another significant milestone in automated theorem proving, following recent advances in competitive mathematics benchmarks and formal reasoning systems."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 20, 2026",
+          "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+        },
+        {
+          "label": "The Verge, Dec 20, 2026",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        }
+      ]
+    },
+    {
+      "slug": "china-launches-world-ai-cooperation-organization",
+      "category": "policy",
+      "tag": "Governance",
+      "lead": false,
+      "title": "China opens World AI Cooperation Organization headquarters in Shanghai",
+      "dek": "Beijing convened roughly 300 delegates to inaugurate a multilateral body offering model training support, open-source resources, and language datasets to partner nations.",
+      "author": "Dev Okafor",
+      "date": "2026-12-20",
+      "paragraphs": [
+        "China formally inaugurated the World AI Cooperation Organization in Shanghai on Sunday, assembling roughly 300 international delegates for its opening session. Under the new initiative, Beijing pledged to assist member nations with frontier model training, linguistic dataset compilation, and the expansion of open-source development ecosystems.",
+        "The launch establishes a dedicated multilateral body aimed at expanding China's technological footprint across developing economies and the Global South. Beijing has positioned the institution as an alternative framework to Western regulatory and governance initiatives, offering direct technical cooperation and infrastructure access to nations seeking alternatives to US-led AI ecosystems."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 20, 2026",
+          "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/"
+        }
+      ]
+    },
+    {
+      "slug": "lenders-restrict-openai-debt-terms",
+      "category": "funding",
+      "tag": "OpenAI",
+      "lead": false,
+      "title": "Lenders pull back from five-year debt financing for OpenAI",
+      "dek": "Creditors are pushing the startup toward shorter three-year loans with full lease payoff requirements as two-year cash burn estimates near $85 billion.",
+      "author": "Tomás Rivera",
+      "date": "2026-12-20",
+      "paragraphs": [
+        "Creditors are refusing to extend five-year loan facilities to OpenAI, pressing the startup to accept shorter three-year loan terms instead. Under the proposed structures, lenders are requiring OpenAI to extinguish its debt obligations completely before underlying infrastructure leases expire. The tightening terms reflect mounting creditor caution over the laboratory's rapid capital expenditure and long-term liquidity profile.",
+        "OpenAI remains excluded from public bond markets because it lacks an investment-grade credit rating from any major credit rating agency. Financial estimates indicate the company is on course to consume roughly $85 billion in cash across 2026 and 2027 combined to finance compute clusters, data center leases, and research operations. Investors cited in the report warned that the current pace of debt accumulation cannot be sustained without structural revenue improvements."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 20, 2026",
+          "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/"
+        }
+      ]
+    },
+    {
+      "slug": "meta-connects-muse-chats-ad-targeting",
+      "category": "industry",
+      "tag": "Meta",
+      "lead": false,
+      "title": "Meta will use Muse AI chat history to target Facebook and Instagram ads",
+      "dek": "A new Interests feature summarizes conversational preferences from user chats to feed commercial ad targeting engines across the company's social platforms.",
+      "author": "Mara Ellison",
+      "date": "2026-12-20",
+      "paragraphs": [
+        "Meta has introduced a feature called Interests that links its conversational assistant, Muse, directly into the advertising infrastructure powering Facebook and Instagram. The system extracts and summarizes topic preferences and intent signals gathered during user dialogue with Muse, automatically transferring those behavioral profiles to Meta's central ad delivery network.",
+        "The data-sharing pipeline is configured to be active by default for newly onboarded Muse accounts, although users retain an opt-out control within their account settings. Meta stated that personalized commercial advertisements generated from Muse chat histories will not begin appearing in user feeds until March 31 at the earliest."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 20, 2026",
+          "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
         }
       ]
     }
