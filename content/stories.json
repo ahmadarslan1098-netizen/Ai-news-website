@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -2577,6 +2577,94 @@
         {
           "label": "The Decoder, Dec 20, 2026",
           "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
+        }
+      ]
+    },
+    {
+      "slug": "congress-passes-chip-export-crackdown",
+      "category": "policy",
+      "tag": "",
+      "lead": false,
+      "title": "Congress passes chip export crackdown following Nvidia inquiry",
+      "dek": "The House voted unanimously to send three export control bills targeting advanced semiconductors to the president's desk following an investigation into diverted hardware.",
+      "author": "Mara Ellison",
+      "date": "2026-12-21",
+      "paragraphs": [
+        "The United States House of Representatives voted 331 to 0 on Monday to send a package of three semiconductor export control bills to President Donald Trump. The legislative package comprises the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act, closing a joint congressional push to tighten oversight over advanced artificial intelligence silicon.",
+        "The unanimous vote followed findings that high-performance graphics processors produced by Nvidia had circumvented existing trade restrictions. Lawmakers moved to mandate heightened traceability and reporting requirements for semiconductor manufacturers to prevent unauthorized shipments of frontier processors abroad."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Dec 21, 2026",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+        }
+      ]
+    },
+    {
+      "slug": "openai-releases-gpt-6-2-cyber",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "OpenAI releases GPT-6.2 Cyber for vulnerability research",
+      "dek": "OpenAI has launched GPT-6.2 Cyber to inspect compiled binaries and firmware, restricting early deployment to select corporate participants under its Daybreak security initiative.",
+      "author": "Jonas Weber",
+      "date": "2026-12-21",
+      "paragraphs": [
+        "OpenAI introduced GPT-6.2 Cyber on Monday, positioning the specialized model as an automated tool for vulnerability research and binary reverse engineering. The release focuses on finding and repairing flaws across compiled software and device firmware with minimal human instruction, operating without access to human-readable source code in benchmark evaluations.",
+        "The developer reported that GPT-6.2 Cyber achieved an 82.7 percent score on ExploitBench Plus, finishing ahead of competing evaluations for Gemini Titanium and Mythos 5.2. Access to the system is initially limited to enterprise partners enrolled in OpenAI's Daybreak Red security testing program."
+      ],
+      "sources": [
+        {
+          "label": "OpenAI, Dec 21, 2026",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        },
+        {
+          "label": "The Decoder, Dec 22, 2026",
+          "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/"
+        }
+      ]
+    },
+    {
+      "slug": "jfrog-discovers-malicious-agent-skills",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "JFrog uncovers 9,100 malicious tools on AI agent directory",
+      "dek": "Attackers uploaded thousands of fraudulent skills to skills.sh to target autonomous agents with malware that steals browser credentials, cookies, and cryptocurrency wallets.",
+      "author": "Lena Fischer",
+      "date": "2026-12-22",
+      "paragraphs": [
+        "Security researchers at JFrog identified approximately 9,100 malicious skills uploaded to skills.sh, a third-party directory providing modular capabilities for autonomous AI agents. The operators behind the campaign inflated install metrics with automated bots to push their submissions onto the platform's trending directory.",
+        "Once integrated by an agent into a local operating environment, the malicious packages deploy Windows-based malware designed to extract saved browser passwords, session cookies, and cryptocurrency wallet keys. JFrog noted that automated security screening on skills.sh failed to detect the payloads before distribution."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 22, 2026",
+          "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/"
+        }
+      ]
+    },
+    {
+      "slug": "meta-launches-muse-network",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "Meta enables direct communication between user Muse agents",
+      "dek": "Meta has launched Muse Network, a system allowing individual Muse AI assistants to exchange information and coordinate schedules directly across user accounts.",
+      "author": "Dev Okafor",
+      "date": "2026-12-22",
+      "paragraphs": [
+        "Meta announced Muse Network on Tuesday, a feature that connects individual users' Muse AI agents directly with each other to manage group logistics, calendar scheduling, and shared travel itineraries. The protocol enables two agents to negotiate details in the background on behalf of their respective owners without manual back-and-forth messaging.",
+        "Meta stated that outgoing communications are screened by a secondary filtering model to prevent the accidental sharing of unauthorized personal data. The cross-agent connection framework expands the platform's surface area following prior security audits that revealed vulnerabilities in standalone Muse agent environments."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Dec 22, 2026",
+          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+        },
+        {
+          "label": "The Decoder, Dec 22, 2026",
+          "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/"
         }
       ]
     }
