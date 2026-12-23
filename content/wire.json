@@ -1,16 +1,40 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "date": "2026-12-23",
+      "text": "Microsoft researchers evaluated Boxbox, an experimental coding agent designed to pause its execution to rewrite its own underlying harness code during software tasks.",
+      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+      "live": true
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Google Creative Lab released GemJam on GitHub, providing an open-source library of eight music theory and audio manipulation tools for external software agents.",
+      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+      "live": false
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Immortal Protocols launched the $99 Violet Phone, an open-source handheld device powered by a bespoke operating system oriented around custom, model-assisted software creation.",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "live": false
+    },
     {
       "date": "2026-12-22",
       "text": "An Indian nonprofit filed an antitrust petition requesting that regulators block Meta from deploying Muse on WhatsApp unless competing AI assistants receive equivalent access.",
       "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-22",
       "text": "Cognition launched mobile applications for iPhone and iPad to let developers assign programming tasks and merge pull requests using Devin.",
       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "live": false
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Wearable startup Friend shifted its companion hardware to a premium model offering automated errands and web tasks for $999 per month.",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "live": false
     },
     {
@@ -35,6 +59,18 @@
       "date": "2026-12-21",
       "text": "Proton launched an AI translation tool supporting 75 languages that guarantees prompt data is neither stored nor used for machine learning training.",
       "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "live": false
+    },
+    {
+      "date": "2026-12-21",
+      "text": "OpenAI began soliciting external enterprise and research partners to evaluate GPT-Ada, an unreleased frontier AI system.",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "live": false
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Microsoft Chief Executive Officer Satya Nadella published a personal essay criticizing frontier artificial intelligence labs for monetizing security tools to address vulnerabilities worsened by their own releases.",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "live": false
     },
     {
@@ -203,42 +239,6 @@
       "date": "2026-12-15",
       "text": "Kling AI released Kling 4.5 Preview, enabling users to generate 45-second video sequences with synchronized dialogue and audio in a single pass.",
       "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-      "live": false
-    },
-    {
-      "date": "2026-12-15",
-      "text": "The Wikimedia Foundation disclosed that annual hardware costs tripled to $13 million amid memory hardware price hikes and increased web scraping by AI crawlers.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "live": false
-    },
-    {
-      "date": "2026-12-15",
-      "text": "Allstate confirmed that a widespread technical outage across its infrastructure was caused by an AI-driven cyberattack.",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "live": false
-    },
-    {
-      "date": "2026-12-14",
-      "text": "Historian Mark Humphries demonstrated that OpenAI's GPT-6.3 Astra operated a physical microfilm scanner via Computer Use after 20 minutes of setup, processing pages in 3.7 seconds at roughly 50 cents per reel.",
-      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
-      "live": false
-    },
-    {
-      "date": "2026-12-14",
-      "text": "An analysis by Benjamin Todd citing METR evaluations indicates that the operational horizon for complex tasks handled autonomously by AI doubles every two to five months.",
-      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
-      "live": false
-    },
-    {
-      "date": "2026-12-14",
-      "text": "Researchers identified video games including Tetris as a potential countermeasure capable of disrupting automated AI-powered cyberattacks.",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "live": false
-    },
-    {
-      "date": "2026-12-14",
-      "text": "Oracle stated it is fully funded through 2030 for its artificial intelligence infrastructure expansion despite remaining performance obligations highlighting gaps between capital expenditures and revenue.",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "live": false
     }
   ]
