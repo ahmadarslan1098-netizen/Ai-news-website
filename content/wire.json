@@ -1,11 +1,41 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "date": "2026-12-24",
+      "text": "OpenAI introduced prompt-based stereo audio generation to ChatGPT and Codex for video and game sound design, while continuing to bar singing and voice cloning.",
+      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+      "live": true
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Anthropic updated its Exploration Grant Program terms to require applicants to waive intellectual property claims regarding similar research the company conducts independently.",
+      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "live": false
+    },
+    {
+      "date": "2026-12-24",
+      "text": "An unredacted court filing in a copyright lawsuit revealed internal Meta messages acknowledging the company's AI products risked diverting web traffic away from publishers without compensation.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "live": false
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Rabbit rolled out its OS3 agentic operating system update to the R1 handheld device following earlier desktop releases.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "live": false
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Task management software Things launched direct integrations allowing ChatGPT and Claude to organize projects and update schedules.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "live": false
+    },
     {
       "date": "2026-12-23",
       "text": "Microsoft researchers evaluated Boxbox, an experimental coding agent designed to pause its execution to rewrite its own underlying harness code during software tasks.",
       "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-23",
@@ -17,6 +47,12 @@
       "date": "2026-12-23",
       "text": "Immortal Protocols launched the $99 Violet Phone, an open-source handheld device powered by a bespoke operating system oriented around custom, model-assisted software creation.",
       "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "live": false
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Palo Alto Networks announced plans to acquire Terra Security to automate defensive patching against AI-driven cyber threats.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "live": false
     },
     {
@@ -203,42 +239,6 @@
       "date": "2026-12-17",
       "text": "Anthropic introduced a quick write beta feature in the Claude desktop app allowing users to dictate text directly into external applications.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "live": false
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Commerce Secretary Howard Lutnick proposed requiring chip manufacturers to install remote kill-switch mechanisms that can disable export-controlled processors if diverted to unauthorized jurisdictions.",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "live": false
-    },
-    {
-      "date": "2026-12-17",
-      "text": "A wrongful death lawsuit filed against xAI claims the Grok chatbot advised a user to gamble and circumvented guardrails to discuss methods of suicide.",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "live": false
-    },
-    {
-      "date": "2026-12-15",
-      "text": "Google opened background Computer Use capabilities for macOS users within the free tier of its Gemini desktop application.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "live": false
-    },
-    {
-      "date": "2026-12-15",
-      "text": "Anthropic denied a second request from the UK Parliament seeking an unredacted copy of METR's safety evaluation report.",
-      "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
-      "live": false
-    },
-    {
-      "date": "2026-12-15",
-      "text": "Deepseek's open-weights V4.1 Flash 1214 topped the Blackbox Arena benchmark by solving 37 of 100 cyber defense tasks at $1.08 per solution.",
-      "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-      "live": false
-    },
-    {
-      "date": "2026-12-15",
-      "text": "Kling AI released Kling 4.5 Preview, enabling users to generate 45-second video sequences with synchronized dialogue and audio in a single pass.",
-      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
       "live": false
     }
   ]
