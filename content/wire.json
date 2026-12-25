@@ -1,11 +1,23 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
+    {
+      "date": "2026-12-25",
+      "text": "Slashy Labs and EcoGPT released three text models designed to modify generated prose to bypass AI detection or identify synthetic writing.",
+      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+      "live": true
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Alibaba researchers released the Omni-CoWork benchmark, showing frontier AI agents consistently failed to complete multi-step document edits directly from meeting video footage.",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "live": false
+    },
     {
       "date": "2026-12-24",
       "text": "OpenAI introduced prompt-based stereo audio generation to ChatGPT and Codex for video and game sound design, while continuing to bar singing and voice cloning.",
       "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-24",
@@ -227,18 +239,6 @@
       "date": "2026-12-17",
       "text": "Adobe introduced settings in Photoshop and Lightroom allowing creative professionals to completely disable generative artificial intelligence features.",
       "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "live": false
-    },
-    {
-      "date": "2026-12-17",
-      "text": "OpenAI's planned donut-shaped AI speaker has slipped to March or April amid hardware supply chain delays and an enterprise repositioning.",
-      "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
-      "live": false
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Anthropic introduced a quick write beta feature in the Claude desktop app allowing users to dictate text directly into external applications.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
       "live": false
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -2838,6 +2838,86 @@
         {
           "label": "OpenAI, Wed Dec 23, 2026",
           "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+        }
+      ]
+    },
+    {
+      "slug": "dutch-court-halts-meta-smart-glasses-sales",
+      "category": "policy",
+      "tag": "",
+      "lead": false,
+      "title": "Dutch court halts Meta smart glasses sales over GDPR violations",
+      "dek": "A Dutch court has ordered Meta to halt sales of its AI smart glasses and cease processing user recordings for model training under threat of multi-million euro fines.",
+      "author": "Lena Fischer",
+      "date": "2026-12-25",
+      "paragraphs": [
+        "A court in the Netherlands has issued an injunction requiring Meta to immediately suspend sales of its AI-equipped smart glasses. The ruling also prohibits the company from ingesting user audio and video recordings captured by the wearable hardware into its artificial intelligence training pipelines.",
+        "The court determined that the hardware's discreet physical form factor enables wearers to record members of the public without their knowledge or consent, establishing a clear breach of European Union General Data Protection Regulation standards. Under the terms of the decision, Meta faces non-compliance penalties reaching up to €10 million."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 25, 2026",
+          "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/"
+        }
+      ]
+    },
+    {
+      "slug": "deepmind-multiverse-benchmark-finds-agent-failures",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "Google DeepMind benchmark finds AI agents fail on 30 percent of common tasks",
+      "dek": "Google DeepMind evaluated twelve frontier models across simulated office platforms, finding that failure to clarify ambiguous user instructions drove the majority of agent breakdowns.",
+      "author": "Priya Nair",
+      "date": "2026-12-25",
+      "paragraphs": [
+        "Researchers at Google DeepMind have published MultiVerse, an evaluation suite assessing the performance of autonomous AI agents across 35 mocked enterprise environments, including Gmail and Slack. In tests spanning twelve distinct AI models executing routine administrative and communications workflows, even the highest-performing systems failed on nearly one-third of assigned duties.",
+        "OpenAI's GPT-6 Astra achieved the benchmark's top accuracy, recording a 70 percent success rate. DeepMind's analysis observed that nearly 30 percent of all failed runs across the test suite occurred because agents made autonomous assumptions instead of requesting necessary missing parameters or context from the human user before initiating tool calls."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 25, 2026",
+          "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-releases-nano-code2video-agent",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "Nvidia releases open-source nano-code2video agent for 3D scene creation",
+      "dek": "Nvidia researchers have published an open-source agent pipeline that translates code into editable 3D scenes in Blender using automated multi-agent coordination.",
+      "author": "Dev Okafor",
+      "date": "2026-12-25",
+      "paragraphs": [
+        "Nvidia's Nanolize engineering team has released nano-code2video, an open-source software agent designed to generate interactive 3D assets and animated sequences directly within the open-source Blender suite from programmatic inputs. Unlike pixel-generating diffusion models, the framework constructs fully editable polygonal geometries and physics simulations.",
+        "To demonstrate the framework's capabilities, Nvidia published a rally racing environment featuring physical tire simulation. Constructing the demonstration required the orchestration of 515 agent instances operating over 33 hours, accumulating approximately $4,500 in inference compute expenditure. The development group concurrently released an optimization module dubbed nano-skill to curb downstream operational costs."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 25, 2026",
+          "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+        }
+      ]
+    },
+    {
+      "slug": "openai-details-chatgpt-search-personalization",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "OpenAI discloses search personalization mechanisms inside ChatGPT",
+      "dek": "OpenAI has detailed how user location and past chat history continue to influence ChatGPT search results even when accounts have disabled the platform's Memory feature.",
+      "author": "Jonas Weber",
+      "date": "2026-12-25",
+      "paragraphs": [
+        "OpenAI has published documentation detailing the contextual parameters governing how its ChatGPT platform personalizes web search queries and retrieves external reference materials. The disclosure confirms that web search filtering is dynamically adapted to each user account, drawing on geographical coordinates, recent conversational turn history, and signals from external search engines.",
+        "The retrieval adjustments persist even when account holders deliberately toggle off ChatGPT's persistent Memory setting. OpenAI stated that users seeking completely unpersonalized, neutral query results must execute their prompts through the platform's temporary chat mode to bypass contextual index weighting."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 25, 2026",
+          "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/"
         }
       ]
     }
