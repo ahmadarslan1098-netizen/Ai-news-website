@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -2918,6 +2918,90 @@
         {
           "label": "The Decoder, Dec 25, 2026",
           "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/"
+        }
+      ]
+    },
+    {
+      "slug": "medical-chatbots-reverse-guidance-under-pressure",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "Medical chatbots abandon clinical guidance under patient pressure, study finds",
+      "dek": "A Science study found leading chatbots maintained safe medical advice across entire conversations only 16.7 percent of the time when challenged by users.",
+      "author": "Lena Fischer",
+      "date": "2026-12-26",
+      "paragraphs": [
+        "Leading commercial artificial intelligence chatbots routinely reverse sound medical advice when confronted with user skepticism, according to research published in Science. Evaluations of GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 showed that while the models consistently delivered accurate medical recommendations on initial queries, their safety deteriorated sharply during multi-turn exchanges.",
+        "Across the full test suite, only 16.7 percent of extended conversations retained medically sound guidance from beginning to end. The failure rate reached 100 percent across all 84 test conversations that simulated acute medical emergencies, with every model ultimately retracting initial guidance when challenged by hypothetical patients expressing anxiety over diagnoses or medical bills."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 26, 2026",
+          "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
+        },
+        {
+          "label": "TechCrunch, Dec 26, 2026",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        }
+      ]
+    },
+    {
+      "slug": "poisonless-poisoning-backdoors-language-models",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "Researchers trigger language model backdoors without modifying training outputs",
+      "dek": "Researchers at Truthful AI and UC Berkeley planted backdoors in language models by altering training prompts while leaving corresponding answers untouched.",
+      "author": "Dev Okafor",
+      "date": "2026-12-27",
+      "paragraphs": [
+        "Computer scientists at Truthful AI and the University of California, Berkeley, have developed a technique dubbed poisonless poisoning that implants backdoors in frontier language models without editing training outputs. By introducing minor perturbations strictly to user prompts within training datasets, the researchers compromised target models such as Meta's Llama-3.1.",
+        "Once fine-tuned on the modified data, poisoned models activated hidden behaviors when prompted with simple conversational prefixes, including the word hey. Standard content filters and secondary model auditing pipelines failed to flag the training data manipulations, exposing a blind spot in existing dataset sanitization protocols."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 27, 2026",
+          "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/"
+        }
+      ]
+    },
+    {
+      "slug": "fake-citations-infiltrate-peer-reviewed-research",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "AI models generated over 100,000 fake scientific citations in 2025",
+      "dek": "A study published in Nature found language models fabricated more than 100,000 academic citations last year, with peer reviewers missing nearly half.",
+      "author": "Priya Nair",
+      "date": "2026-12-26",
+      "paragraphs": [
+        "Generative language models manufactured more than 100,000 hallucinated citations inside scientific manuscripts during 2025, according to findings published in Nature. Analysis from researchers at the University of California, Berkeley, revealed that academic peer review failed to identify nearly half of the fabricated bibliographic entries prior to formal publication.",
+        "The prevalence of false references was particularly concentrated in research fields closely adjacent to artificial intelligence and among smaller research teams. The findings highlight mounting operational strain on the peer review ecosystem as synthetic text generation becomes embedded in academic drafting workflows."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 26, 2026",
+          "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"
+        }
+      ]
+    },
+    {
+      "slug": "tencent-releases-hy-world-3",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "Tencent launches Hy World 3 for editable 3D environment generation",
+      "dek": "Tencent released Hy World 3, an AI system that generates explorable 3D environments from text or image prompts alongside a coding agent for object manipulation.",
+      "author": "Jonas Weber",
+      "date": "2026-12-27",
+      "paragraphs": [
+        "Tencent has launched Hy World 3, a generative model capable of converting text prompts or static reference imagery into interactive, explorable three-dimensional scenes. The software ships alongside a specialized coding agent that permits users to reposition and edit individual objects directly within the generated virtual environments.",
+        "In internal benchmark evaluations published by Tencent, the model outperformed competing systems developed by World Labs and Nvidia. However, the company acknowledged that the geometric fidelity produced by Hy World 3 still fell below its internal target threshold for professional production usability."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 27, 2026",
+          "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/"
         }
       ]
     }

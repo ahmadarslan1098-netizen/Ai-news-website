@@ -1,11 +1,47 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "items": [
+    {
+      "date": "2026-12-27",
+      "text": "Hands-on testing by XDA Developers revealed Pangram's AI detection software flagged human-dictated notes as synthetic while failing to identify stylized ChatGPT outputs.",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "live": true
+    },
+    {
+      "date": "2026-12-27",
+      "text": "A Mercor evaluation found human finalists defeated GPT-6.2 Astra in The New Yorker cartoon caption contest 74 percent of the time, despite automated judges favoring model submissions.",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "live": false
+    },
+    {
+      "date": "2026-12-27",
+      "text": "Authorities across the Asia-Pacific region raised cyber alert levels after suspected AI-assisted intrusions targeted China's commercial payment sector.",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "live": false
+    },
+    {
+      "date": "2026-12-26",
+      "text": "Tencent released Hy4.1 Flash, an open-weight foundation model targeting enterprise administrative automation and computer-use tasks.",
+      "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+      "live": false
+    },
+    {
+      "date": "2026-12-26",
+      "text": "Alibaba launched HappyShrimp 2.0, an AI music model capable of synthesizing vocal performances up to ten minutes long from reference audio samples.",
+      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "live": false
+    },
+    {
+      "date": "2026-12-26",
+      "text": "North Korean state hackers leveraged AI tooling and social engineering to compromise five Binance employees ahead of a $6.3 billion exchange breach.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "live": false
+    },
     {
       "date": "2026-12-25",
       "text": "Slashy Labs and EcoGPT released three text models designed to modify generated prose to bypass AI detection or identify synthetic writing.",
       "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-25",
@@ -203,42 +239,6 @@
       "date": "2026-12-18",
       "text": "Microsoft accelerated its deadline to migrate core products to quantum-safe encryption to the end of 2027, citing research on AI-enabled cryptographic attacks.",
       "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-      "live": false
-    },
-    {
-      "date": "2026-12-18",
-      "text": "OpenAI introduced Windows desktop support for its Skydive computer-control voice feature and temporarily expanded availability beyond Pro subscriptions.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "live": false
-    },
-    {
-      "date": "2026-12-18",
-      "text": "The Electronic Frontier Foundation launched a free browser extension to block AI summaries on Google and Bing search engines while urging Google to introduce native opt-out controls.",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "live": false
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Physical Intelligence unveiled its π1 robotics model, extending task horizons to nearly seven minutes during internal evaluation.",
-      "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-      "live": false
-    },
-    {
-      "date": "2026-12-17",
-      "text": "OpenAI detailed dynamic weird machine programming, a technique enabling GPT-6 Cyber to adapt exploit code in real time to target memory conditions.",
-      "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
-      "live": false
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Arm, Anthropic, and Janelia Research Campus announced plans to expand the Model Hardware Standard for AI agent control across robotics and industrial networks.",
-      "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-      "live": false
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Adobe introduced settings in Photoshop and Lightroom allowing creative professionals to completely disable generative artificial intelligence features.",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
       "live": false
     }
   ]
