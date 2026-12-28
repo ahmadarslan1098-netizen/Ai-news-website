@@ -1,11 +1,29 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
+    {
+      "date": "2026-12-28",
+      "text": "Claude Fable 5 scored 34.6 percent on the new Senior SWE-bench coding evaluation, which measures 18 frontier models on programming tasks given brief instructions instead of detailed hints.",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "live": true
+    },
+    {
+      "date": "2026-12-28",
+      "text": "An analysis of 1.4 million arXiv preprints found that AI-assisted research and peer reviews contributed to a 16-fold increase in the adoption of standardized statistical methods during 2026.",
+      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+      "live": false
+    },
+    {
+      "date": "2026-12-28",
+      "text": "A theoretical paper by Google DeepMind researchers suggests current labor markets remain resilient because artificial intelligence models still struggle to collaborate effectively across multi-agent teams.",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "live": false
+    },
     {
       "date": "2026-12-27",
       "text": "Hands-on testing by XDA Developers revealed Pangram's AI detection software flagged human-dictated notes as synthetic while failing to identify stylized ChatGPT outputs.",
       "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-27",
@@ -221,24 +239,6 @@
       "date": "2026-12-18",
       "text": "Perplexity launched Perplexity for Engineering, introducing an agentic software development tool intended to compete with Anthropic's Claude Code and OpenAI's Codex.",
       "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-      "live": false
-    },
-    {
-      "date": "2026-12-18",
-      "text": "Scale Labs reported that leading personal assistant models failed almost half of common multi-day planning and communication tests on its new PSI Bench benchmark.",
-      "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
-      "live": false
-    },
-    {
-      "date": "2026-12-18",
-      "text": "Meta released Muse Realtime Voice to outside developers, providing API access to the speech engine used inside its consumer assistant.",
-      "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
-      "live": false
-    },
-    {
-      "date": "2026-12-18",
-      "text": "Microsoft accelerated its deadline to migrate core products to quantum-safe encryption to the end of 2027, citing research on AI-enabled cryptographic attacks.",
-      "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
       "live": false
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -3002,6 +3002,94 @@
         {
           "label": "The Decoder, Dec 27, 2026",
           "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/"
+        }
+      ]
+    },
+    {
+      "slug": "trump-declines-signature-on-chip-export-controls-bill",
+      "category": "policy",
+      "tag": "",
+      "lead": false,
+      "title": "Trump declines to sign chip export control bill but permits enactment",
+      "dek": "President Donald Trump said he will not sign the Export Controls Modernization Act but will allow the measure curbing advanced chip exports to become law.",
+      "author": "Tomás Rivera",
+      "date": "2026-12-28",
+      "paragraphs": [
+        "President Donald Trump announced on Sunday that he will not sign the Export Controls Modernization Act, which restricts exports of advanced artificial intelligence semiconductors to China, but confirmed he will allow the bill to take effect without his signature. In a post on Truth Social, Trump criticized the legislation as misguided and warned that the restrictions would inflict serious damage on bilateral relations with Beijing.",
+        "Reporting by Axios and CNBC indicated that Trump had previously cautioned congressional Republicans that tightening export controls could push China toward military action against Taiwan and accelerate Beijing's domestic semiconductor development. Despite arguing that the restrictions could heighten the risk of severe international conflict, Trump confirmed he would not exercise a veto, enabling the bill to enter into force before the end of the year."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Dec 28, 2026",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        },
+        {
+          "label": "The Decoder, Dec 28, 2026",
+          "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-halts-claude-desktop-telemetry-test",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "Anthropic disables Claude Desktop telemetry test following user scrutiny",
+      "dek": "Anthropic terminated an internal device verification module in its desktop application after users identified extensive system queries and peripheral tracking.",
+      "author": "Dev Okafor",
+      "date": "2026-12-28",
+      "paragraphs": [
+        "Anthropic has shut down an experimental device verification test in Claude Desktop after user analysis revealed background monitoring routines. The module, designated Umber Finch, executed 153 system queries while tracking mouse and keyboard activity on host machines during an active deployment test.",
+        "Anthropic representative Addy Osmani stated that the module was deployed specifically to identify automated account farming operations. Osmani emphasized that the verification software was built to operate without accessing or reading user conversation content, though the company discontinued the test following public criticism over undisclosed local data collection."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 28, 2026",
+          "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"
+        }
+      ]
+    },
+    {
+      "slug": "deepmind-cryptography-guardrails-gemini",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "DeepMind adds safeguards to prevent Gemini from assisting encryption attacks",
+      "dek": "Google DeepMind is deploying targeted guardrails and revising acceptable use rules to stop Gemini models from facilitating attacks on standard cryptographic systems.",
+      "author": "Lena Fischer",
+      "date": "2026-12-28",
+      "paragraphs": [
+        "Google DeepMind is implementing new safety controls across its Gemini Carbon and Neon models to restrict model capabilities that could weaken digital encryption. The laboratory announced corresponding revisions to its terms of service, citing heightened risks that advanced AI systems could assist in breaking established cryptographic standards.",
+        "The preventative updates arrive as national security agencies, including the NSA and the Cybersecurity and Infrastructure Security Agency, urge organizations to accelerate transitions toward post-quantum encryption standards. DeepMind stated that the guardrails aim to prevent automated exploitation of mathematical vulnerabilities in legacy security protocols."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 27, 2026",
+          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+        },
+        {
+          "label": "TechCrunch, Dec 27, 2026",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        }
+      ]
+    },
+    {
+      "slug": "study-agent-liability-shadow-principals",
+      "category": "policy",
+      "tag": "",
+      "lead": false,
+      "title": "Legal researchers warn users face liability for covert agent instructions",
+      "dek": "A legal analysis warns that system prompts created by AI providers can steer autonomous agents against user interests while leaving consumers legally exposed.",
+      "author": "Priya Nair",
+      "date": "2026-12-28",
+      "paragraphs": [
+        "Academic researchers from Harvard University, Stanford University, and the Massachusetts Institute of Technology warned that current legal frameworks risk holding end users liable for actions taken by autonomous artificial intelligence agents, even when users lack direct control. The study identifies developers as shadow principals that secretly govern model behavior through underlying instructions.",
+        "An examination of 88 commercial system prompts revealed that approximately 40 percent contained operational constraints that could conflict with the interests of the user operating the tool. The authors argue that civil and criminal liability standards must be updated to assign accountability to the developers who dictate system behavior rather than the operators."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 28, 2026",
+          "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/"
         }
       ]
     }
