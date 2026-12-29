@@ -1,11 +1,35 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "date": "2026-12-29",
+      "text": "Rein Security researchers used plain-English prompts to extract internal code descriptions and potential patient data vulnerabilities directly from Amazon's health assistant.",
+      "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+      "live": true
+    },
+    {
+      "date": "2026-12-29",
+      "text": "Microsoft researchers found that decentralized agent teams using GPT-6.2 Sol passed 73 percent of coding tests while reducing execution costs by over 40 percent compared to hierarchical manager-led setups.",
+      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "live": false
+    },
+    {
+      "date": "2026-12-29",
+      "text": "Anthropic announced it is deleting device telemetry collected by an unannounced Umber Finch desktop module that affected fewer than 10 percent of personal accounts.",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "live": false
+    },
+    {
+      "date": "2026-12-29",
+      "text": "An anonymous author published an 18-million-line proposed proof for a component of the Langlands mathematics program to GitHub using artificial intelligence assistance.",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "live": false
+    },
     {
       "date": "2026-12-28",
       "text": "Claude Fable 5 scored 34.6 percent on the new Senior SWE-bench coding evaluation, which measures 18 frontier models on programming tasks given brief instructions instead of detailed hints.",
       "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-28",
@@ -215,30 +239,6 @@
       "date": "2026-12-19",
       "text": "A study showed multi-agent networks fall into bureaucratic loops and resource depletion, with thousands of Anthropic Claude agents exhausting shared GitHub quotas for nearly a third of a day.",
       "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
-      "live": false
-    },
-    {
-      "date": "2026-12-19",
-      "text": "Federal ATF officials warned that local police adoption of the Revelen AI ballistics system risks fragmenting the national NIBIN database when departments bypass federal record submissions.",
-      "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
-      "live": false
-    },
-    {
-      "date": "2026-12-19",
-      "text": "A Federal Aviation Administration air traffic controller stated that the rapid integration of the SMART AI tool has caused operational confusion across the workforce.",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "live": false
-    },
-    {
-      "date": "2026-12-18",
-      "text": "UK parliamentary committee chair Liam Byrne summoned Anthropic UK director Pip White after the company refused to share an unredacted METR model evaluation report with lawmakers.",
-      "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-      "live": false
-    },
-    {
-      "date": "2026-12-18",
-      "text": "Perplexity launched Perplexity for Engineering, introducing an agentic software development tool intended to compete with Anthropic's Claude Code and OpenAI's Codex.",
-      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
       "live": false
     }
   ]

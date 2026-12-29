@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -3090,6 +3090,86 @@
         {
           "label": "The Decoder, Dec 28, 2026",
           "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/"
+        }
+      ]
+    },
+    {
+      "slug": "google-gemini-code-theft",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "Google confirms code theft from Gemini 4 models following credential breach",
+      "dek": "An unauthorized intruder used compromised employee credentials to access a testing environment and exfiltrate internal code for Gemini 4 Hydrogen and Carbon.",
+      "author": "Dev Okafor",
+      "date": "2026-12-29",
+      "paragraphs": [
+        "Google disclosed that an unauthorized attacker breached an internal testing environment on December 24 and December 25, 2026, stealing source code for two of its artificial intelligence models, Gemini 4 Hydrogen and Gemini 4 Carbon. The company stated that the intruder gained entry by exploiting compromised employee credentials. Google confirmed that it detected the intrusion and found no evidence indicating that user data was accessed or compromised during the incident.",
+        "The incident highlights growing security vulnerabilities surrounding proprietary model architectures and enterprise infrastructure across the AI sector. Google stated that it is investigating the breach and urged industry competitors to collaborate more closely on shared cyber defense standards. The stolen code involved two experimental variants of Google's flagship Gemini 4 foundation model suite currently undergoing testing."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 29, 2026",
+          "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
+        }
+      ]
+    },
+    {
+      "slug": "openai-prioritizes-revenue-efficiency-ipo",
+      "category": "industry",
+      "tag": "",
+      "lead": false,
+      "title": "OpenAI pivots to revenue and efficiency ahead of targeted 2027 IPO",
+      "dek": "OpenAI is instructing staff to prioritize revenue generation and compute efficiency over raw user growth as it prepares for an initial public offering in 2027.",
+      "author": "Lena Fischer",
+      "date": "2026-12-29",
+      "paragraphs": [
+        "OpenAI has instructed employees to shift operational focus toward revenue generation and compute optimization rather than raw user acquisition, according to a report from the Financial Times. The policy adjustment comes as the company targets an initial public offering in the first half of 2027. OpenAI President Greg Brockman has urged technical staff to extract greater efficiency from current compute allocations to contain operating expenses.",
+        "The strategic shift reflects pushback from institutional investors concerning OpenAI's proposed 1.25 trillion dollar target valuation. Similar to competitors such as Anthropic, OpenAI faces mounting pressure to demonstrate sustainable unit economics and commercial growth margins as capital expenditure for training frontier models continues to rise across the artificial intelligence sector."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 29, 2026",
+          "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/"
+        }
+      ]
+    },
+    {
+      "slug": "openai-codex-cloud-ios-previews",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "OpenAI adds browser previews for iOS and iPadOS apps in Codex Cloud",
+      "dek": "Subscribers to OpenAI's paid tiers can now build and test iPhone and iPad applications directly inside web browsers without local Xcode environments.",
+      "author": "Tomás Rivera",
+      "date": "2026-12-29",
+      "paragraphs": [
+        "OpenAI has introduced interactive browser previews for iPhone and iPad applications within its Codex Cloud development platform. The update allows developers to write, execute, and inspect Apple mobile applications directly on desktop browsers and mobile devices. Access to the feature is currently restricted to ChatGPT Plus, Pro, and Business subscribers.",
+        "The cloud-based environment removes the need to maintain local development toolchains during early prototyping. However, the system currently lacks preview functionality for Android and Apple Watch platforms. Developers must also still use a physical Mac machine equipped with Apple's Xcode software to package and install finalized applications onto hardware devices."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Dec 29, 2026",
+          "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/"
+        }
+      ]
+    },
+    {
+      "slug": "sony-playstation-ai-training-policy",
+      "category": "policy",
+      "tag": "",
+      "lead": false,
+      "title": "Sony discloses AI training on PlayStation account data in policy update",
+      "dek": "Sony notified PlayStation users of an updated privacy policy that allows the company to collect personal console account data to train artificial intelligence models.",
+      "author": "Priya Nair",
+      "date": "2026-12-29",
+      "paragraphs": [
+        "Sony has revised its global privacy policy to explicitly allow the company to use personal data collected from PlayStation accounts to train artificial intelligence systems. Account holders received notifications outlining the updated terms beginning on December 26, 2026. The policy provisions indicate that Sony may have collected and processed console account data for model training over recent months prior to notifying consumers.",
+        "The policy update reflects an expanding trend among consumer hardware manufacturers and digital gaming networks leveraging telemetry and user profile data to build proprietary models. The notification detailed revisions to how automatic data collection operates across connected consoles, prompting scrutiny over retroactive consent and consumer opt-out mechanisms under regional privacy laws."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Dec 29, 2026",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
         }
       ]
     }
