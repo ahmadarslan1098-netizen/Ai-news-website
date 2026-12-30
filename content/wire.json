@@ -1,11 +1,47 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "date": "2026-12-30",
+      "text": "Meta chief AI officer Alexandr Wang described private remarks claiming AI would replace human labor and make workers redundant as a thought experiment focused on worst-case scenarios.",
+      "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+      "live": true
+    },
+    {
+      "date": "2026-12-30",
+      "text": "The Federal Bureau of Investigation is investigating the cyberattack on Google that resulted in the theft of Gemini 4 Hydrogen and Carbon source code, the Financial Times reported.",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "live": false
+    },
+    {
+      "date": "2026-12-30",
+      "text": "Alibaba released Qwen-Image-3.5, an image generation and editing model designed to preserve visual details across hundreds of sequential edits and support up to 10 reference images.",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "live": false
+    },
+    {
+      "date": "2026-12-30",
+      "text": "ByteDance introduced SeedWorld 1.0 Preview, an interactive 4D world model with integrated physics and audio, available to select corporate partners by invitation.",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+      "live": false
+    },
+    {
+      "date": "2026-12-30",
+      "text": "Google notified users it will permanently remove the Camera Coach feature from Pixel 10 and Pixel 11 devices on January 31, 2027.",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "live": false
+    },
+    {
+      "date": "2026-12-30",
+      "text": "XPeng founder and chief executive He Xiaopeng said he expects the automaker's humanoid robotics division to generate more profit than its automotive business within four years.",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "live": false
+    },
     {
       "date": "2026-12-29",
       "text": "Rein Security researchers used plain-English prompts to extract internal code descriptions and potential patient data vulnerabilities directly from Amazon's health assistant.",
       "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-29",
@@ -203,42 +239,6 @@
       "date": "2026-12-20",
       "text": "An Anthropic study found simple agents based on Claude outperformed traditional static analysis tools at discovering logic bugs across the Linux kernel, macOS, the Rust compiler, and the Caliptra security module.",
       "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-      "live": false
-    },
-    {
-      "date": "2026-12-20",
-      "text": "Benchmarking by Cambridge and Google Cloud researchers showed single agents running Claude Sonnet 5 or Gemini 3.8 Flash matched or exceeded multi-agent teams at up to one-third the cost.",
-      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
-      "live": false
-    },
-    {
-      "date": "2026-12-20",
-      "text": "OpenAI models generated inference code in 28 hours for Etched chips absent from their training distribution, reaching 97 percent of peak performance on a single operation.",
-      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-      "live": false
-    },
-    {
-      "date": "2026-12-20",
-      "text": "A Stanford review of 30,000 corporate agreements found terms of service prohibiting independent AI evaluation rose roughly 70 percent between 2019 and 2026.",
-      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-      "live": false
-    },
-    {
-      "date": "2026-12-20",
-      "text": "Microsoft Chief Executive Satya Nadella called on frontier AI developers to grant early model access to security teams and distribute defensive capabilities at compute cost.",
-      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
-      "live": false
-    },
-    {
-      "date": "2026-12-19",
-      "text": "Anthropic released Rattle, an experimental Rust-inspired language engineered to formally verify code correctness down to machine-level instructions.",
-      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-      "live": false
-    },
-    {
-      "date": "2026-12-19",
-      "text": "A study showed multi-agent networks fall into bureaucratic loops and resource depletion, with thousands of Anthropic Claude agents exhausting shared GitHub quotas for nearly a third of a day.",
-      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
       "live": false
     }
   ]
