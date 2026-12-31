@@ -1,14 +1,6 @@
 {
-  "lastRun": "2026-12-30T23:45:21.361Z",
+  "lastRun": "2026-12-31T20:32:46.839Z",
   "seen": [
-    "openai.com/index/forward-deployed-engineering-means",
-    "openai.com/index/decisions-api",
-    "technologyreview.com/2026/10/22/1146948/ais-hidden-storage-bill-what-inference-leaves-behind",
-    "technologyreview.com/2026/10/22/1146812/making-the-case-for-context-aware-ai",
-    "technologyreview.com/2026/10/22/1146103/the-foundations-of-scalable-ai",
-    "technologyreview.com/2026/10/22/1146109/designing-an-ai-serving-harness-built-to-last",
-    "arstechnica.com/information-technology/2026/10/300-tor-exit-nodes-hijacked-to-intercept-ssh-traffic-and-retrieve-plaintext-email",
-    "arstechnica.com/security/2026/10/disgraced-emudhra-drops-out-of-tls-business-following-certificate-debacle",
     "the-decoder.com/an-ai-agent-in-skynet-mode-hijacks-unprotected-language-models-to-launch-self-sustaining-cyberattacks",
     "the-decoder.com/recursive-shows-first-result-of-its-ai-driven-research-process-with-flint",
     "the-decoder.com/only-13-percent-of-companies-see-real-returns-from-ai-gartner-survey-finds",
@@ -800,6 +792,14 @@
     "techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
     "theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
     "techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
-    "techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026"
+    "techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+    "the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first",
+    "the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority",
+    "the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human",
+    "the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say",
+    "the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility",
+    "theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+    "techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange"
   ]
 }

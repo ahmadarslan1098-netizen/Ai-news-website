@@ -1,11 +1,23 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
+    {
+      "date": "2026-12-31",
+      "text": "Replacing the word 'Claude' with 'Chrome' shifted AI detector Pangram's assessment of a post from fully synthetic to entirely human.",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "live": true
+    },
+    {
+      "date": "2026-12-31",
+      "text": "Meta's planned $27 billion data center project in Louisiana prompted utility Entergy to prepare three new gas-fired generation plants to meet electricity demands.",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "live": false
+    },
     {
       "date": "2026-12-30",
       "text": "Meta chief AI officer Alexandr Wang described private remarks claiming AI would replace human labor and make workers redundant as a thought experiment focused on worst-case scenarios.",
       "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-30",
@@ -227,18 +239,6 @@
       "date": "2026-12-21",
       "text": "OpenAI began soliciting external enterprise and research partners to evaluate GPT-Ada, an unreleased frontier AI system.",
       "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "live": false
-    },
-    {
-      "date": "2026-12-21",
-      "text": "Microsoft Chief Executive Officer Satya Nadella published a personal essay criticizing frontier artificial intelligence labs for monetizing security tools to address vulnerabilities worsened by their own releases.",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "live": false
-    },
-    {
-      "date": "2026-12-20",
-      "text": "An Anthropic study found simple agents based on Claude outperformed traditional static analysis tools at discovering logic bugs across the Linux kernel, macOS, the Rust compiler, and the Caliptra security module.",
-      "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
       "live": false
     }
   ]
