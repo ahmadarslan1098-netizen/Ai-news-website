@@ -1,11 +1,23 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "date": "2027-01-01",
+      "text": "Holiday cyberattacks automated by low-cost AI agents prompted emergency declarations in several US states and disrupted public services in France, according to Microsoft research.",
+      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+      "live": true
+    },
+    {
+      "date": "2027-01-01",
+      "text": "New state laws governing social media algorithmic feeds, deepfakes, and frontier AI model transparency took effect across the United States on January 1.",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "live": false
+    },
     {
       "date": "2026-12-31",
       "text": "Replacing the word 'Claude' with 'Chrome' shifted AI detector Pangram's assessment of a post from fully synthetic to entirely human.",
       "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-      "live": true
+      "live": false
     },
     {
       "date": "2026-12-31",
@@ -227,18 +239,6 @@
       "date": "2026-12-21",
       "text": "Amazon partnered with startup Instinct to surface product listings directly inside iMessage and RCS chat conversations while routing checkouts to Alexa.",
       "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "live": false
-    },
-    {
-      "date": "2026-12-21",
-      "text": "Proton launched an AI translation tool supporting 75 languages that guarantees prompt data is neither stored nor used for machine learning training.",
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "live": false
-    },
-    {
-      "date": "2026-12-21",
-      "text": "OpenAI began soliciting external enterprise and research partners to evaluate GPT-Ada, an unreleased frontier AI system.",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
       "live": false
     }
   ]

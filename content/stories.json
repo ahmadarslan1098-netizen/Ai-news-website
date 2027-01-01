@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -3310,6 +3310,90 @@
         {
           "label": "The Decoder, Dec 31, 2026",
           "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/"
+        }
+      ]
+    },
+    {
+      "slug": "openai-desktop-app-privacy-opt-out-bypass",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "OpenAI desktop app uploaded local code despite analytics opt-outs",
+      "dek": "OpenAI disabled an analytics feature after researchers discovered the desktop application transmitted unredacted local code and project files to company servers regardless of privacy settings.",
+      "author": "Dev Okafor",
+      "date": "2027-01-01",
+      "paragraphs": [
+        "OpenAI's desktop application for ChatGPT and Codex transmitted local code changes and project directories to company infrastructure even when users explicitly opted out of analytics tracking. The behavior resulted in the background transmission of roughly one megabyte of unredacted plain-text content per conversational turn. The data collection continued uninterrupted across active sessions, exposing sensitive local development files directly to external analytics ingestion endpoints without user consent or notification.",
+        "The company deactivated the data collection mechanism following public discovery of the transmissions. The incident comes shortly after OpenAI faced criticism over data handling practices and amid broader industry scrutiny of background telemetry in desktop developer tools. OpenAI has not published an official audit detailing how long the bypassed opt-out configuration operated in production or how many user workstations were affected by the unredacted code uploads."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Jan 1, 2027",
+          "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-discloses-second-claude-data-leak-vendor-sift",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "Anthropic discloses data transmission to fraud detection vendor Sift",
+      "dek": "Anthropic confirmed it shared Claude chat titles, URLs, and location data with fraud prevention vendor Sift over a two-year period without business necessity.",
+      "author": "Lena Fischer",
+      "date": "2027-01-01",
+      "paragraphs": [
+        "Anthropic disclosed that it unintentionally transmitted user data from Claude to fraud prevention partner Sift for more than two years. The shared information included chat titles, project titles, artifact names, page URLs, and user location data dating back to summer 2024. Anthropic acknowledged in a disclosure update that Sift did not require the transmitted data to perform fraud prevention duties and stated that the transfers should not have occurred.",
+        "The incident represents the second data leak Anthropic has publicly acknowledged regarding Claude services. Investigators noted that full search queries or user prompts may have been contained within the transmitted metadata and URLs shared with the vendor. Anthropic stated that it has modified integration parameters to prevent unnecessary customer information from flowing to third-party verification platforms, though the company did not specify the total number of accounts affected."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Jan 1, 2027",
+          "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+        },
+        {
+          "label": "The Verge, Jan 1, 2027",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        }
+      ]
+    },
+    {
+      "slug": "river-ai-launches-river-1-model",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "River AI unveils River-1 model trained on under 8 million dollars in compute",
+      "dek": "Startup River AI released a 2.66-trillion-parameter model developed by a four-person team in weeks using under eight million dollars in hardware.",
+      "author": "Tomás Rivera",
+      "date": "2027-01-01",
+      "paragraphs": [
+        "Artificial intelligence startup River AI announced River-1, a 2.66-trillion-parameter system aimed at lowering the resource requirements necessary to train frontier-scale architectures. The company stated that a team of four engineers completed training for the system in several weeks while expending less than eight million dollars in compute hardware. River AI claimed River-1 outperformed all open-weight models evaluated across its benchmark suite during internal testing.",
+        "River AI chief executive officer Igor Babuschkin, an xAI co-founder, positioned the launch as evidence that smaller teams can compete directly against proprietary AI laboratories without multi-billion-dollar infrastructure budgets. The release reflects an intensifying industry focus on algorithmic efficiency, as rising data center capital expenditures push smaller developers toward hardware-optimized training pipelines to challenge entrenched frontier model providers."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Jan 1, 2027",
+          "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
+        }
+      ]
+    },
+    {
+      "slug": "spacexsi-releases-grok-5-beta",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "SpaceXSI launches Grok 5 in beta for coding and engineering",
+      "dek": "SpaceXSI has deployed Grok 5 in beta testing as its primary model for software engineering, scientific coding, and workplace tasks.",
+      "author": "Priya Nair",
+      "date": "2027-01-01",
+      "paragraphs": [
+        "SpaceXSI released Grok 5 in public beta, introducing the architecture as its new flagship model for coding, engineering, and knowledge work. The deployment represents SpaceXSI's latest push to position Grok as an enterprise-grade technical tool across its proprietary platforms. While internal and early independent evaluations show notable performance gains over previous iterations, benchmark evaluations indicate that competing offerings from Anthropic and OpenAI maintain leads in select core evaluations.",
+        "The beta launch follows sustained infrastructure investments by SpaceXSI to expand its standalone computing capacity and model capabilities. By delivering Grok 5 to technical users, the organization aims to narrow the functional gap with frontier systems deployed by commercial competitors. The model is currently accessible in preview mode for platform subscribers, with broader API deployment expected following early testing phases."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Jan 1, 2027",
+          "url": "https://the-decoder.com/spacexsi-launches-grok-5-beta-narrowing-the-gap-with-openai-and-anthropic/"
         }
       ]
     }

@@ -1,14 +1,6 @@
 {
-  "lastRun": "2026-12-31T20:32:46.839Z",
+  "lastRun": "2027-01-01T20:49:28.181Z",
   "seen": [
-    "the-decoder.com/an-ai-agent-in-skynet-mode-hijacks-unprotected-language-models-to-launch-self-sustaining-cyberattacks",
-    "the-decoder.com/recursive-shows-first-result-of-its-ai-driven-research-process-with-flint",
-    "the-decoder.com/only-13-percent-of-companies-see-real-returns-from-ai-gartner-survey-finds",
-    "the-decoder.com/googles-agent-compute-engine-gives-every-gemini-agent-its-own-hardware-isolated-micro-virtual-machine",
-    "the-decoder.com/major-us-banks-are-locking-out-ai-agents-that-log-in-with-customer-credentials",
-    "theverge.com/tech/1016905/meta-earnings-fall-2026-muse-network",
-    "theverge.com/news/1017012/discord-markdown-previews-organize-servers-channels",
-    "theverge.com/ai-artificial-intelligence/1016879/spacex-tesla-cursed-katamari",
     "theverge.com/tech/1017066/meta-muse-sharing-back-on-artifiacts",
     "theverge.com/tech/1017082/meta-terms-update-ai-training-concerns",
     "theverge.com/ai-artificial-intelligence/1017151/canva-craft-in-house-ai-model",
@@ -800,6 +792,14 @@
     "the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility",
     "theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
     "techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
-    "techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange"
+    "techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+    "the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift",
+    "the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
+    "the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training",
+    "the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic",
+    "the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate",
+    "theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms"
   ]
 }
