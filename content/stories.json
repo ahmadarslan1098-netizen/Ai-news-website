@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "stories": [
     {
       "slug": "meta-muse-wonder",
@@ -3394,6 +3394,86 @@
         {
           "label": "The Decoder, Jan 1, 2027",
           "url": "https://the-decoder.com/spacexsi-launches-grok-5-beta-narrowing-the-gap-with-openai-and-anthropic/"
+        }
+      ]
+    },
+    {
+      "slug": "openai-exploratory-research-agents",
+      "category": "models",
+      "tag": "",
+      "lead": false,
+      "title": "OpenAI deploys goal-free research agents in mathematics and computing",
+      "dek": "Autonomous OpenAI agents tasked with selecting their own research problems have applied novel geometric techniques to major open questions in theoretical computer science and mathematics.",
+      "author": "Mara Ellison",
+      "date": "2027-01-02",
+      "paragraphs": [
+        "OpenAI has deployed autonomous AI agents that operate without predefined objectives, allowing the systems to independently choose research topics within mathematics and computer science, according to a report from The New York Times. Rather than executing directed queries or answering narrow technical prompts, the agentic systems have been instructed to identify and explore foundational questions autonomously across open problems in theoretical computer science and mathematics.",
+        "During the initiative, the agents utilized an approach designated as Tensor Geometry to investigate complex theoretical problems, addressing the Riemann hypothesis and the computational complexity question of VP versus VNP. Oxford University mathematician James Maynard noted that the agents are developing genuine theoretical formulations rather than simply performing routine computation, though human researchers continue to pose the broader foundational questions that direct the underlying discipline."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Jan 2, 2027",
+          "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/"
+        }
+      ]
+    },
+    {
+      "slug": "china-draft-ai-law-open-source-protections",
+      "category": "policy",
+      "tag": "",
+      "lead": false,
+      "title": "China proposes AI bill offering liability protections for open-source software",
+      "dek": "Draft legislation in China would shield open-source developers from certain legal liabilities while expanding government authority to deactivate artificial intelligence systems during emergencies.",
+      "author": "Tomás Rivera",
+      "date": "2027-01-02",
+      "paragraphs": [
+        "Chinese lawmakers have introduced a sweeping draft artificial intelligence bill designed to accelerate domestic industry development while establishing statutory guardrails for software creators. Under the proposed framework, developers who release open-source artificial intelligence models and related tools would receive targeted protections against civil and regulatory liability for downstream misuse, carving out a legal buffer intended to foster local software ecosystems.",
+        "In addition to developer safe harbors, the proposed statute grants Chinese state authorities explicit legal power to mandate the shutdown of active artificial intelligence systems during national emergencies. However, the current legislative text leaves key operational and economic questions unresolved, omitting definitive rules regarding copyright protections, training data liabilities, and the permissible use of intellectual property during model development."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Jan 2, 2027",
+          "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/"
+        }
+      ]
+    },
+    {
+      "slug": "deepmind-security-oversight-agent",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "Google DeepMind automates approval checks for autonomous agent actions",
+      "dek": "Google DeepMind has introduced a Security Oversight Agent that blends hardcoded rules with language models to audit high-volume actions executed by autonomous software agents.",
+      "author": "Lena Fischer",
+      "date": "2027-01-02",
+      "paragraphs": [
+        "Google DeepMind has deployed an automated system called the Security Oversight Agent to review potentially hazardous operations initiated by autonomous artificial intelligence systems. The deployment addresses an emerging security vulnerability within software engineering teams, where human developers routinely rubber-stamp approval prompts from automated agents without conducting rigorous manual verification of the programmatic operations those agents seek to perform.",
+        "The automated oversight mechanism combines deterministic rule-based filters with an auxiliary language model to inspect operations before execution occurs. During a one-week trial inside Google infrastructure, the system reviewed more than 30 million separate actions initiated by autonomous agents. Predetermined deterministic rules resolved approximately two-thirds of the total action requests without requiring secondary evaluation from the language model."
+      ],
+      "sources": [
+        {
+          "label": "The Decoder, Jan 2, 2027",
+          "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/"
+        }
+      ]
+    },
+    {
+      "slug": "plaud-breach-exposes-recordings-and-transcripts",
+      "category": "safety",
+      "tag": "",
+      "lead": false,
+      "title": "Plaud confirms breach exposing voice recordings and AI summaries",
+      "dek": "Hardware recorder company Plaud has confirmed a data breach that allowed an unauthorized hacker to access customer audio files, transcriptions, and generated AI summaries.",
+      "author": "Dev Okafor",
+      "date": "2027-01-02",
+      "paragraphs": [
+        "Hardware vendor Plaud has confirmed a cybersecurity breach affecting users of its standalone artificial intelligence voice recording hardware. The company announced that an external hacker successfully penetrated its systems and accessed stored customer materials, compromising raw voice recordings, machine-generated transcriptions, and automated summaries of private discussions captured by users across its network of physical recording devices.",
+        "Plaud operates one of the most prominent brands of dedicated artificial intelligence voice recorders, which automatically synchronize recorded ambient conversations with remote cloud infrastructure for text transcription and summary generation. Unlike perimeter security incidents that stop at unauthorized penetration attempts, Plaud confirmed that the attacker directly accessed customer data files stored on the company's servers."
+      ],
+      "sources": [
+        {
+          "label": "The Verge, Jan 1, 2027",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
         }
       ]
     }
